@@ -12,9 +12,9 @@ The Situated Reality Lab explores how computing can become a seamless and symbio
 
 Our research is organised around three connected directions:
 
-- **Human Augmentation** — embodied AI, telexistence, cybernetic avatars and technologies that extend human capability.
-- **Situational Spatial Intelligence** — context-aware AI and adaptive interfaces that understand people, place, activity and intent.
-- **Robust & Deployable XR** — resilient immersive systems and infrastructure designed for real-world environments.
+- **Human Augmentation** — body-centric interaction, embodied AI, telexistence and wearable interfaces that extend human perception and agency.
+- **Situational Spatial Intelligence** — context-aware multimodal AI and adaptive spatial interfaces that sense place, geometry and user intent.
+- **Everyday & Deployable XR** — resilient smart-glasses and cross-device XR systems engineered for dynamic everyday environments.
 
 ## Website
 
@@ -71,7 +71,7 @@ Campus photographs are credited to the [HKU Wallpaper Gallery](https://hku.hk/mu
 ## Contact
 
 Situated Reality Lab<br>
+Room HW-107, 1/F, Haking Wong Building<br>
 Department of Data and Systems Engineering<br>
 The University of Hong Kong<br>
-8/F, Haking Wong Building<br>
 Pokfulam Road, Hong Kong SAR
