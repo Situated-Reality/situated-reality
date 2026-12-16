@@ -482,4 +482,27 @@
       setGaze(0, 0);
     }
   }
+  /* 13. Interactive News Photo Gallery */
+  document.querySelectorAll('[data-news-gallery]').forEach((gallery) => {
+    const mainImg = gallery.querySelector('[data-gallery-main]');
+    const counter = gallery.querySelector('[data-gallery-counter]');
+    const thumbs = [...gallery.querySelectorAll('[data-gallery-thumb]')];
+    const prevBtn = gallery.querySelector('[data-gallery-prev]');
+    const nextBtn = gallery.querySelector('[data-gallery-next]');
+    if (!mainImg || !thumbs.length) return;
+    let index = 0;
+
+    const show = (nextIndex) => {
+      index = (nextIndex + thumbs.length) % thumbs.length;
+      const btn = thumbs[index];
+      mainImg.src = btn.dataset.src;
+      mainImg.alt = btn.dataset.alt || '';
+      if (counter) counter.textContent = `${index + 1} / ${thumbs.length}`;
+      thumbs.forEach((t, i) => t.setAttribute('aria-pressed', String(i === index)));
+    };
+
+    prevBtn?.addEventListener('click', () => show(index - 1));
+    nextBtn?.addEventListener('click', () => show(index + 1));
+    thumbs.forEach((btn, i) => btn.addEventListener('click', () => show(i)));
+  });
 })();
