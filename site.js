@@ -206,7 +206,6 @@
     const publicationStatus = document.querySelector('[data-publication-status]');
     const publications = [...document.querySelectorAll('.pub-list > li')];
     const publicationYears = [...document.querySelectorAll('.pub-year')];
-    const pubChips = [...document.querySelectorAll('[data-pub-chip]')];
     const isDefaultPublication = (item) => ['conference', 'journal', 'thesis'].includes(item.dataset.publicationType);
     let showAllPublications = false;
 
@@ -240,14 +239,6 @@
       item.appendChild(btn);
     });
 
-    const syncChips = () => {
-      const q = search.value.trim().toLowerCase();
-      pubChips.forEach((chip) => {
-        const active = q !== '' && q === (chip.dataset.pubChip || '').toLowerCase();
-        chip.setAttribute('aria-pressed', String(active));
-      });
-    };
-
     const filterPublications = () => {
       const query = search.value.toLowerCase().trim();
       const eligible = publications.filter((item) => showAllPublications || isDefaultPublication(item));
@@ -275,20 +266,12 @@
           ? `Showing ${visible.length}${query ? ` of ${eligible.length}` : ''} ${label}.`
           : `No matching ${label}.${showAllPublications ? ' Try another search.' : ' Try another search or show all publications.'}`;
       }
-      syncChips();
     };
 
     search.addEventListener('input', filterPublications);
     publicationToggle?.addEventListener('click', () => {
       showAllPublications = !showAllPublications;
       filterPublications();
-    });
-    pubChips.forEach((chip) => {
-      chip.addEventListener('click', () => {
-        const term = chip.dataset.pubChip || '';
-        search.value = search.value.trim().toLowerCase() === term.toLowerCase() ? '' : term;
-        filterPublications();
-      });
     });
     filterPublications();
   }
