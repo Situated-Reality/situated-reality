@@ -62,10 +62,6 @@
       document.head.appendChild(meta);
     }
     meta.content = theme === 'dark' ? '#050f19' : '#f4f7f6';
-    const modeLabel = document.querySelector('[data-telemetry-mode]');
-    if (modeLabel) {
-      modeLabel.textContent = theme === 'dark' ? 'Dark Spatial' : 'Light Adaptive';
-    }
   };
 
   if (head) {
@@ -170,7 +166,7 @@
   addEventListener('hashchange', () => setTimeout(revealVisible, 60));
   revealVisible();
 
-  /* 5. Spatial Pointer Spotlight & Hero Depth Parallax */
+  /* 5. Spatial Pointer Spotlight on Cards */
   if (!reducedMotion && finePointer) {
     document.querySelectorAll('[data-spatial-card]').forEach((card) => {
       card.addEventListener(
@@ -183,29 +179,6 @@
         { passive: true }
       );
     });
-
-    const hero = document.querySelector('.campus-hero');
-    if (hero) {
-      hero.addEventListener(
-        'pointermove',
-        (event) => {
-          const rect = hero.getBoundingClientRect();
-          const hx = ((event.clientX - rect.left) / rect.width - 0.5) * 2;
-          const hy = ((event.clientY - rect.top) / rect.height - 0.5) * 2;
-          hero.style.setProperty('--hx', hx.toFixed(3));
-          hero.style.setProperty('--hy', hy.toFixed(3));
-        },
-        { passive: true }
-      );
-      hero.addEventListener(
-        'pointerleave',
-        () => {
-          hero.style.setProperty('--hx', '0');
-          hero.style.setProperty('--hy', '0');
-        },
-        { passive: true }
-      );
-    }
   }
 
   /* 6. Campus-Break Parallax */

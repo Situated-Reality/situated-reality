@@ -320,8 +320,6 @@ html[data-theme="dark"] .site-nav a[aria-current="page"] {
    ========================================================================== */
 
 .campus-hero {
-  --hx: 0;
-  --hy: 0;
   position: relative;
   min-height: min(84vh, 860px);
   display: flex;
@@ -333,13 +331,10 @@ html[data-theme="dark"] .site-nav a[aria-current="page"] {
 
 .campus-hero > img {
   position: absolute;
-  inset: -2%;
-  width: 104%;
-  max-width: none;
-  height: 104%;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  transform: translate3d(calc(var(--hx) * -10px), calc(var(--hy) * -8px), 0);
-  transition: transform 0.35s var(--ease-spatial);
   animation: hero-in 1.1s ease both;
 }
 
@@ -374,42 +369,6 @@ html[data-theme="dark"] .site-nav a[aria-current="page"] {
   width: min(var(--max), calc(100% - 44px));
   margin: 0 auto;
   padding: 96px 0 74px;
-}
-
-.hero-telemetry {
-  display: inline-flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 18px;
-  padding: 7px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  border-radius: var(--radius-pill);
-  background: rgba(5, 18, 30, 0.56);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  color: rgba(235, 246, 248, 0.92);
-  font: 650 11px/1.2 var(--mono);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.hero-telemetry__dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #4ef0d8;
-  box-shadow: 0 0 10px #4ef0d8;
-}
-
-.hero-telemetry a {
-  color: var(--yellow);
-  text-decoration: none;
-}
-
-.hero-telemetry a:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .eyebrow {
@@ -2055,15 +2014,8 @@ html[data-theme="dark"] .badge {
   align-items: center;
   min-height: 68px;
   margin-bottom: 18px;
-  padding: 10px 16px;
-  border-radius: var(--radius-md);
+  padding: 6px 0;
   background: transparent;
-  transition: background-color 0.25s ease;
-}
-
-html[data-theme="dark"] .teaching-brand {
-  background: rgba(246, 250, 249, 0.94);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
 }
 
 .teaching-brand img {
@@ -2828,13 +2780,13 @@ html[data-theme="dark"] .logo-strip {
 }
 
 html[data-theme="dark"] .logo-strip a {
-  background: rgba(244, 249, 248, 0.94);
-  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(13, 30, 46, 0.92);
+  border-color: rgba(186, 224, 236, 0.14);
 }
 
-html[data-theme="dark"] .logo-strip a.logo-strip__sir {
-  background: rgba(13, 30, 46, 0.92);
-  border-color: rgba(96, 230, 220, 0.22);
+html[data-theme="dark"] .logo-strip a:hover {
+  border-color: var(--teal);
+  background: rgba(18, 40, 62, 0.96);
 }
 
 .logo-strip a:hover {

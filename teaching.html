@@ -8,7 +8,7 @@
   <meta name="description" content="Teaching by the Situated Reality Lab at HKU.">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon-mark.png">
   <script>(()=>{try{const s=localStorage.getItem('sir-theme');const t=(s==='dark'||s==='light')?s:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-  <link rel="stylesheet" href="site.css?v=20261216-spatial">
+  <link rel="stylesheet" href="site.css?v=20261216-spatial2">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -31,12 +31,6 @@
     <section class="campus-hero">
       <img src="assets/campus/main-building-1.webp" alt="HKU Main Building">
       <div class="hero-copy">
-        <div class="hero-telemetry">
-          <span class="hero-telemetry__dot" aria-hidden="true"></span>
-          <span>HKU &amp; Cambridge</span>
-          <span aria-hidden="true">·</span>
-          <span>Courses &amp; Supervision</span>
-        </div>
         <span class="eyebrow">Teaching</span>
         <h1>Learning through <span class="text-accent">curiosity</span> and dialogue.</h1>
         <p>We care about cultivating the next generation of researchers through open dialogue, critical thinking and teaching that evolves with the field.</p>
@@ -55,7 +49,7 @@
 
       <div class="teaching-group reveal" data-institution="hku" data-spatial-card>
         <div class="teaching-brand">
-          <img src="assets/brand/hku-logo.png" alt="The University of Hong Kong">
+          <img src="assets/brand/hku-logo.png" data-light-src="assets/brand/hku-logo.png" data-dark-src="assets/brand/hku-logo-dark.png" alt="The University of Hong Kong">
         </div>
         <div class="timeline">
           <article class="course">
@@ -89,7 +83,7 @@
 
       <div class="teaching-group reveal" data-institution="cambridge" data-spatial-card>
         <div class="teaching-brand teaching-brand--cam">
-          <img src="assets/brand/cambridge-logo.webp" alt="University of Cambridge">
+          <img src="assets/brand/cambridge-logo.webp" data-light-src="assets/brand/cambridge-logo.webp" data-dark-src="assets/brand/cambridge-logo-dark.png" alt="University of Cambridge">
         </div>
         <div class="timeline">
           <article class="course">
@@ -146,9 +140,9 @@
   </main>
 
   <div class="logo-strip">
-    <a href="https://www.hku.hk/" target="_blank" rel="noreferrer" aria-label="The University of Hong Kong"><img src="assets/brand/hku-logo.png" alt="The University of Hong Kong"></a>
-    <a href="https://engg.hku.hk/" target="_blank" rel="noreferrer" aria-label="Faculty of Engineering, The University of Hong Kong"><img src="assets/brand/engineering-logo.png" alt="Faculty of Engineering"></a>
-    <a href="https://www.dase.hku.hk/" target="_blank" rel="noreferrer" aria-label="Department of Data and Systems Engineering, The University of Hong Kong"><img src="assets/brand/dase-logo.png" alt="Department of Data and Systems Engineering"></a>
+    <a href="https://www.hku.hk/" target="_blank" rel="noreferrer" aria-label="The University of Hong Kong"><img src="assets/brand/hku-logo.png" data-light-src="assets/brand/hku-logo.png" data-dark-src="assets/brand/hku-logo-dark.png" alt="The University of Hong Kong"></a>
+    <a href="https://engg.hku.hk/" target="_blank" rel="noreferrer" aria-label="Faculty of Engineering, The University of Hong Kong"><img src="assets/brand/engineering-logo.png" data-light-src="assets/brand/engineering-logo.png" data-dark-src="assets/brand/engineering-logo-dark.png" alt="Faculty of Engineering"></a>
+    <a href="https://www.dase.hku.hk/" target="_blank" rel="noreferrer" aria-label="Department of Data and Systems Engineering, The University of Hong Kong"><img src="assets/brand/dase-logo.png" data-light-src="assets/brand/dase-logo.png" data-dark-src="assets/brand/dase-logo-dark.png" alt="Department of Data and Systems Engineering"></a>
     <a class="logo-strip__sir" href="/" aria-label="Situated Reality Lab home"><img src="assets/brand/sir-full.png" data-light-src="assets/brand/sir-full.png" data-dark-src="assets/brand/sir-full-white.png" alt="Situated Reality Lab"></a>
   </div>
 
@@ -191,6 +185,6 @@
       <span>Department of Data and Systems Engineering, The University of Hong Kong</span>
     </div>
   </footer>
-  <script src="site.js?v=20261216-spatial"></script>
+  <script src="site.js?v=20261216-spatial2"></script>
 </body>
 </html>
