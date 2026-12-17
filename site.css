@@ -711,11 +711,11 @@ html[data-theme="dark"] .filter-chip__count {
 }
 
 .sir-i {
-  color: var(--orange);
+  color: #f3a112;
 }
 
 html[data-theme="dark"] .sir-i {
-  color: var(--yellow);
+  color: #ffc94d;
 }
 
 .sir-initial {
@@ -1745,17 +1745,43 @@ aside[id] {
   display: none !important;
 }
 
-.person img,
-.person-placeholder {
+.person__media {
+  position: relative;
   width: 100%;
   aspect-ratio: 1;
-  object-fit: cover;
+  overflow: hidden;
   background: linear-gradient(135deg, var(--navy), var(--teal));
-  transition: transform 0.5s var(--ease-spatial);
+  cursor: pointer;
 }
 
-.person:hover img {
-  transform: scale(1.035);
+.person__media img,
+.person-placeholder {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s var(--ease-spatial), transform 0.52s var(--ease-spatial);
+}
+
+.person__cartoon {
+  opacity: 0;
+  transform: scale(1.04);
+  pointer-events: none;
+}
+
+.person:hover .person__photo,
+.person:focus-within .person__photo,
+.person.is-cartoon .person__photo {
+  opacity: 0;
+  transform: scale(1.03);
+}
+
+.person:hover .person__cartoon,
+.person:focus-within .person__cartoon,
+.person.is-cartoon .person__cartoon {
+  opacity: 1;
+  transform: scale(1);
 }
 
 .person__portrait--collaborator {

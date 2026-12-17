@@ -299,6 +299,13 @@
     teamFilters.forEach((btn) => btn.addEventListener('click', () => applyTeamFilter(btn.dataset.teamFilter)));
   }
 
+  /* Tap-to-toggle cartoon portrait on touch devices */
+  document.querySelectorAll('.person__media').forEach((media) => {
+    media.addEventListener('click', () => {
+      media.closest('.person')?.classList.toggle('is-cartoon');
+    });
+  });
+
   /* 9. Teaching Interactive Institution Filter */
   const teachingFilters = [...document.querySelectorAll('[data-teaching-filter]')];
   if (teachingFilters.length) {
