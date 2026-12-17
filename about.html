@@ -11,7 +11,7 @@
   <meta property="og:image" content="assets/campus/centennial-campus.webp">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon-mark.png">
   <script>(()=>{try{const s=localStorage.getItem('sir-theme');const t=(s==='dark'||s==='light')?s:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-  <link rel="stylesheet" href="site.css?v=20261217-dase-lab">
+  <link rel="stylesheet" href="site.css?v=20261217-edgetalk">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -98,18 +98,53 @@
           </div>
         </article>
 
-        <article class="news-event reveal" data-spatial-card>
+        <article class="news-event reveal" data-news-gallery data-spatial-card>
           <div class="news-event__media">
-            <img src="assets/events/everydayxr-2026.jpg" alt="Participants at the first EverydayXR workshop at ACM UbiComp 2026 in Shanghai" width="2000" height="1333" loading="lazy">
+            <img data-gallery-main src="assets/events/edgetalk-per-ola-1.webp" alt="Prof. Per Ola Kristensson presenting Using AI to amplify humans at HKU Tam Wing Fan Inno Wing Two" width="1024" height="576">
+            <div class="news-gallery__controls">
+              <span class="news-gallery__counter" data-gallery-counter>1 / 5</span>
+              <div class="news-gallery__arrows">
+                <button type="button" class="news-gallery__btn" data-gallery-prev aria-label="Previous EdgeTalk photo">‹</button>
+                <button type="button" class="news-gallery__btn" data-gallery-next aria-label="Next EdgeTalk photo">›</button>
+              </div>
+            </div>
+          </div>
+          <div class="news-gallery__thumbs" role="group" aria-label="EdgeTalk with Prof. Per Ola Kristensson photo gallery">
+            <button type="button" class="news-gallery__thumb" data-gallery-thumb data-src="assets/events/edgetalk-per-ola-1.webp" data-alt="Prof. Per Ola Kristensson presenting Using AI to amplify humans at HKU Tam Wing Fan Inno Wing Two" aria-pressed="true" aria-label="Photo 1: Using AI to amplify humans keynote"><img src="assets/events/edgetalk-per-ola-1.webp" alt=""></button>
+            <button type="button" class="news-gallery__thumb" data-gallery-thumb data-src="assets/events/edgetalk-per-ola-2.webp" data-alt="Prof. Xiang Li hosting a fireside Q&amp;A with Prof. Per Ola Kristensson at HKU Inno Wing Two" aria-pressed="false" aria-label="Photo 2: Fireside Q&amp;A hosted by Prof. Xiang Li"><img src="assets/events/edgetalk-per-ola-2.webp" alt=""></button>
+            <button type="button" class="news-gallery__thumb" data-gallery-thumb data-src="assets/events/edgetalk-per-ola-3.webp" data-alt="Group photo of Prof. Per Ola Kristensson, Prof. Xiang Li and SiR Lab members at Tam Wing Fan Inno Wing Two, HKU" aria-pressed="false" aria-label="Photo 3: Group photo at Tam Wing Fan Inno Wing Two"><img src="assets/events/edgetalk-per-ola-3.webp" alt=""></button>
+            <button type="button" class="news-gallery__thumb" data-gallery-thumb data-src="assets/events/edgetalk-per-ola-4.webp" data-alt="Prof. Per Ola Kristensson presenting Automatic virtual tools in immersive environments at HKU Inno Wing Two" aria-pressed="false" aria-label="Photo 4: Automatic virtual tools in immersive environments"><img src="assets/events/edgetalk-per-ola-4.webp" alt=""></button>
+            <button type="button" class="news-gallery__thumb" data-gallery-thumb data-src="assets/events/edgetalk-per-ola-5.webp" data-alt="Prof. Per Ola Kristensson discussing AI-assisted design activity simulation at HKU" aria-pressed="false" aria-label="Photo 5: AI-assisted design simulation talk"><img src="assets/events/edgetalk-per-ola-5.webp" alt=""></button>
           </div>
           <div class="news-event__copy">
-            <span class="eyebrow">EverydayXR 2026 · Workshop recap · Shanghai</span>
-            <h3>A wonderful first EverydayXR.</h3>
-            <p>The first EverydayXR workshop at ACM UbiComp ’26 in Shanghai has successfully concluded. Thank you to all participants, speakers and organisers for the inspiring discussions on XR in everyday situations. We look forward to seeing you at future events!</p>
-            <a href="https://sites.google.com/view/everyday-xr/home" target="_blank" rel="noreferrer">Explore the workshop ↗</a>
+            <span class="eyebrow">EdgeTalk · 4 November 2026 · GBA Horizons 湾区潮见</span>
+            <h3>Hosting Prof. Per Ola Kristensson at HKU.</h3>
+            <p class="news-event__meta">“Using AI to amplify humans”</p>
+            <p>On 4 November 2026, S<span class="sir-i">i</span>R Lab hosted <strong>Prof. Per Ola Kristensson</strong> (University of Cambridge) at The University of Hong Kong for an <strong>EdgeTalk</strong> and <strong>GBA Horizons (湾区潮见)</strong> seminar, hosted by <strong>Prof. Xiang Li</strong>. We warmly thank HKU’s <strong>Tam Wing Fan Inno Wing Two</strong> (Faculty of Engineering) for providing the venue and facilities.</p>
           </div>
         </article>
       </div>
+
+      <details class="news-archive reveal">
+        <summary>
+          <span class="news-archive__summary-left">
+            <span>Archived news</span>
+            <span class="news-archive__count">1</span>
+          </span>
+          <span class="news-archive__toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="news-archive__list">
+          <article class="news-archive__item">
+            <img src="assets/events/everydayxr-2026.jpg" alt="Participants at the first EverydayXR workshop at ACM UbiComp 2026 in Shanghai" width="2000" height="1333">
+            <div class="news-archive__copy">
+              <span class="eyebrow">EverydayXR 2026 · Workshop recap · Shanghai</span>
+              <h3>A wonderful first EverydayXR.</h3>
+              <p>The first EverydayXR workshop at ACM UbiComp ’26 in Shanghai has successfully concluded. Thank you to all participants, speakers and organisers for the inspiring discussions on XR in everyday situations. We look forward to seeing you at future events!</p>
+              <a href="https://sites.google.com/view/everyday-xr/home" target="_blank" rel="noreferrer">Explore the workshop ↗</a>
+            </div>
+          </article>
+        </div>
+      </details>
     </section>
 
     <section class="section section--spatial" id="research-focus">
@@ -274,6 +309,6 @@
       <span>Department of Data and Systems Engineering, The University of Hong Kong</span>
     </div>
   </footer>
-  <script src="site.js?v=20261217-dase-lab"></script>
+  <script src="site.js?v=20261217-edgetalk"></script>
 </body>
 </html>

@@ -944,6 +944,116 @@ html[data-theme="dark"] .sir-i {
   white-space: normal;
 }
 
+/* Archived News Drawer */
+.news-archive {
+  margin-top: 32px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.news-archive[open] {
+  border-color: var(--teal);
+  box-shadow: var(--shadow-sm);
+}
+
+.news-archive > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 24px;
+  color: var(--ink);
+  font: 700 12.5px/1.2 var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease;
+}
+
+.news-archive > summary::-webkit-details-marker {
+  display: none;
+}
+
+.news-archive > summary:hover {
+  background: var(--surface-callout-tint);
+}
+
+.news-archive__summary-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.news-archive__count {
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  color: var(--teal);
+  font-size: 11px;
+}
+
+.news-archive__toggle {
+  color: var(--teal);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.news-archive[open] .news-archive__toggle::before {
+  content: "Hide −";
+}
+
+.news-archive:not([open]) .news-archive__toggle::before {
+  content: "View archive +";
+}
+
+.news-archive__list {
+  display: grid;
+  gap: 18px;
+  padding: 0 24px 24px;
+  border-top: 1px solid var(--line);
+}
+
+.news-archive__item {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  padding-top: 22px;
+}
+
+.news-archive__item img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line);
+}
+
+.news-archive__copy h3 {
+  margin: 10px 0;
+  font-size: clamp(1.2rem, 1.6vw, 1.45rem);
+}
+
+.news-archive__copy p {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.news-archive__copy a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration-color: var(--teal);
+  text-underline-offset: 3px;
+}
+
 .recruitment-notice {
   margin-top: 18px;
   padding: 18px 20px;
@@ -3087,6 +3197,7 @@ html[data-theme="dark"] .logo-strip a:hover {
   .section-grid,
   .about-intro--overview,
   .lab-news__grid,
+  .news-archive__item,
   .foot-grid,
   .join-feature,
   .join-feature--reverse,
