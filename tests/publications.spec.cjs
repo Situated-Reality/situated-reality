@@ -42,14 +42,14 @@ async function exerciseView(browser, viewport) {
   try {
     await page.goto(publicationURL);
     const all = await page.locator('.pub-list > li').evaluateAll(items => items.map(item => item.dataset.publicationType));
-    assert.equal(all.length, 39);
+    assert.equal(all.length, 40);
     assert.ok(all.every(Boolean), 'Every bibliography entry needs an explicit type');
-    assert.equal(all.filter(type => defaultTypes.has(type)).length, 22);
+    assert.equal(all.filter(type => defaultTypes.has(type)).length, 23);
 
     const toggle = page.locator('[data-publication-toggle]');
     const search = page.locator('[data-publication-search]');
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
-    await assertList(page, 22, true);
+    await assertList(page, 23, true);
     const initial = await visibleEntries(page);
     for (const excluded of ['Can People Distinguish Human and AI Agency', 'Dagstuhl Seminar 24232', 'stories of SIGCHI’s influence']) {
       assert.ok(!initial.some(entry => entry.text.includes(excluded)), `${excluded} should be hidden by default`);
@@ -63,7 +63,7 @@ async function exerciseView(browser, viewport) {
     await toggle.focus();
     await toggle.press('Space');
     assert.equal(await toggle.getAttribute('aria-expanded'), 'true');
-    await assertList(page, 39, false);
+    await assertList(page, 40, false);
     await assertNoOverflow(page, `${viewport.width}px expanded`);
 
     await search.fill('Can People Distinguish Human and AI Agency');
@@ -72,7 +72,7 @@ async function exerciseView(browser, viewport) {
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
     await assertList(page, 0, true);
     await search.fill('');
-    await assertList(page, 22, true);
+    await assertList(page, 23, true);
 
     await search.fill('Auto-Paizo Games');
     await assertList(page, 1, true);
@@ -80,24 +80,24 @@ async function exerciseView(browser, viewport) {
     await assertList(page, 1, false);
     await search.fill('');
     assert.equal(await toggle.getAttribute('aria-expanded'), 'true', 'Clearing search must preserve expanded mode');
-    await assertList(page, 39, false);
+    await assertList(page, 40, false);
 
     await search.fill('zzzz-no-publication-matches-this-query');
     await assertList(page, 0, false);
     await search.fill('');
-    await assertList(page, 39, false);
+    await assertList(page, 40, false);
 
     await page.getByRole('button', { name: 'Switch to dark mode' }).click();
     await page.waitForFunction(() => document.documentElement.dataset.theme === 'dark');
     await assertNoOverflow(page, `${viewport.width}px dark expanded`);
     await toggle.click();
-    await assertList(page, 22, true);
+    await assertList(page, 23, true);
     await assertNoOverflow(page, `${viewport.width}px dark default`);
 
     await toggle.click();
     await page.reload();
     assert.equal(await page.locator('[data-publication-toggle]').getAttribute('aria-expanded'), 'false', 'Reload must restore full-papers-and-theses mode');
-    await assertList(page, 22, true);
+    await assertList(page, 23, true);
     assert.deepEqual(errors, [], 'No JavaScript errors');
     console.log(`PASS ${viewport.width}×${viewport.height}: filtering, search, numbering, keyboard, dark theme and reload`);
   } finally {
@@ -115,9 +115,9 @@ async function main() {
       const page = await context.newPage();
       await page.goto(publicationURL);
       const entries = await visibleEntries(page);
-      assert.equal(entries.length, 22, 'Without JavaScript, default view still contains 22 full papers and theses');
+      assert.equal(entries.length, 23, 'Without JavaScript, default view still contains 23 full papers and theses');
       assert.ok(entries.every(entry => defaultTypes.has(entry.type)), 'No supplemental entries should flash before JavaScript runs');
-      assert.deepEqual(entries.map(entry => entry.value), entries.map((_, index) => 22 - index), 'Static fallback numbering should match the default view');
+      assert.deepEqual(entries.map(entry => entry.value), entries.map((_, index) => 23 - index), 'Static fallback numbering should match the default view');
       console.log('PASS JavaScript-disabled default view');
     } finally {
       await context.close();
