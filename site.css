@@ -1110,13 +1110,13 @@ html[data-theme="dark"] .sir-i {
 
 .news-archive__item {
   display: grid;
-  grid-template-columns: minmax(220px, 320px) minmax(0, 1fr);
-  gap: 24px;
+  grid-template-columns: minmax(220px, 300px) minmax(0, 1fr) auto;
+  gap: 24px 28px;
   align-items: center;
   padding-top: 22px;
 }
 
-.news-archive__item img {
+.news-archive__item > img {
   width: 100%;
   height: auto;
   aspect-ratio: 3 / 2;
@@ -1137,11 +1137,52 @@ html[data-theme="dark"] .sir-i {
   line-height: 1.65;
 }
 
+.news-archive__copy p:last-child {
+  margin-bottom: 0;
+}
+
 .news-archive__copy a {
   color: var(--ink);
   font-weight: 700;
   text-decoration-color: var(--teal);
   text-underline-offset: 3px;
+}
+
+.news-archive__aside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-width: 210px;
+  padding-left: 24px;
+  border-left: 1px solid var(--line);
+}
+
+.news-archive__logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.25s var(--ease-spatial), opacity 0.2s ease;
+}
+
+.news-archive__logo:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.news-archive__logo img {
+  width: 168px;
+  height: auto;
+  display: block;
+}
+
+.news-archive__aside .button {
+  margin-top: 0;
+  padding: 10px 18px;
+  font-size: 0.88rem;
+  white-space: nowrap;
 }
 
 .recruitment-notice {
@@ -3298,7 +3339,8 @@ html[data-theme="dark"] .logo-strip a:hover {
     grid-template-columns: 1fr;
   }
 
-  .news-highlight__aside {
+  .news-highlight__aside,
+  .news-archive__aside {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: flex-start;
@@ -3306,8 +3348,19 @@ html[data-theme="dark"] .logo-strip a:hover {
     min-width: 0;
   }
 
+  .news-archive__aside {
+    padding-left: 0;
+    padding-top: 16px;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+
   .news-highlight__logo img {
     width: 152px;
+  }
+
+  .news-archive__logo img {
+    width: 138px;
   }
 
   .join-feature__media,

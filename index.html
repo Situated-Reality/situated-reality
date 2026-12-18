@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon-mark.png">
   <meta name="color-scheme" content="light dark">
   <script>(()=>{let s=null;try{s=localStorage.getItem('sir-theme')}catch(e){}const t=(s==='dark'||s==='light')?s:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='dark'?'#050f19':'#f4f7f6';})();</script>
-  <link rel="stylesheet" href="site.css?v=20261219-chi27-logo">
+  <link rel="stylesheet" href="site.css?v=20261219-ubicomp-logo">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -150,12 +150,17 @@
         </summary>
         <div class="news-archive__list">
           <article class="news-archive__item">
-            <img src="assets/events/everydayxr-2026.jpg" alt="Participants at the first EverydayXR workshop at ACM UbiComp 2026 in Shanghai" width="2000" height="1333">
+            <img class="news-archive__photo" src="assets/events/everydayxr-2026.jpg" alt="Participants at the first EverydayXR workshop at ACM UbiComp 2026 in Shanghai" width="2000" height="1333">
             <div class="news-archive__copy">
               <span class="eyebrow">EverydayXR 2026 · Workshop recap · Shanghai</span>
               <h3>A wonderful first EverydayXR.</h3>
               <p>The first EverydayXR workshop at ACM UbiComp ’26 in Shanghai has successfully concluded. Thank you to all participants, speakers and organisers for the inspiring discussions on XR in everyday situations. We look forward to seeing you at future events!</p>
-              <a href="https://sites.google.com/view/everyday-xr/home" target="_blank" rel="noreferrer">Explore the workshop ↗</a>
+            </div>
+            <div class="news-archive__aside">
+              <a class="news-archive__logo" href="https://www.ubicomp.org/ubicomp-iswc-2026/" target="_blank" rel="noreferrer" aria-label="ACM UbiComp / ISWC 2026 Shanghai">
+                <img src="assets/events/ubicomp2026-logo.png" data-light-src="assets/events/ubicomp2026-logo.png" data-dark-src="assets/events/ubicomp2026-logo-dark.png" alt="ACM UbiComp / ISWC 2026 Shanghai" width="168" height="88">
+              </a>
+              <a class="button button--ghost" href="https://sites.google.com/view/everyday-xr/home" target="_blank" rel="noreferrer">Explore the workshop ↗</a>
             </div>
           </article>
         </div>
