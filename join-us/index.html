@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon-mark.png">
   <meta name="color-scheme" content="light dark">
   <script>(()=>{let s=null;try{s=localStorage.getItem('sir-theme')}catch(e){}const t=(s==='dark'||s==='light')?s:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='dark'?'#050f19':'#f4f7f6';})();</script>
-  <link rel="stylesheet" href="site.css?v=20261219-mobile-theme">
+  <link rel="stylesheet" href="site.css?v=20261219-join-redesign">
 </head>
 <body class="join-page">
   <a class="skip" href="#content">Skip to content</a>
@@ -52,18 +52,59 @@
     </nav>
 
     <section class="section section--tint" id="recruitment-status">
-      <div class="section-grid">
+      <div class="join-section-head">
         <div>
           <span class="eyebrow">Recruitment update · 25 November 2026</span>
           <h2>2027 PhD main round is closed.</h2>
         </div>
-        <div class="status-card prose reveal" data-spatial-card>
+        <p class="join-section-head__lede">Our research sits at the intersection of <strong>HCI, AI and XR</strong>—building intelligent interactive systems, multimodal &amp; embodied AI, spatial intelligence, and human–AI interaction for XR and smart glasses.</p>
+      </div>
+
+      <div class="status-matrix reveal">
+        <article class="status-tile status-tile--closed" data-spatial-card>
+          <div class="status-tile__top">
+            <span class="status-pill status-pill--closed">Closed</span>
+            <span class="status-tile__meta">2027 Entry</span>
+          </div>
+          <h3>PhD Main Round</h3>
           <p><strong>The main round for 2027 PhD entry is now closed.</strong> If you applied in the main round and have not received a shortlisting email, please consider your main-round application unsuccessful.</p>
-          <p>Applicants already shortlisted in the main round should expect to hear from us <strong>around February 2027</strong>.</p>
-          <p><strong>Clearing rounds: exceptional HKU-PS applicants are still welcome.</strong> You must hold a First Class Honours bachelor’s degree (or equivalent) from a <strong>global top-50 university or a leading undergraduate university in China</strong>, have an undergraduate <strong>GPA in the top 5% of your cohort</strong> (or <strong>within the top 10% if you have an extensive publication record</strong>), a <strong>published first-author paper at a top-tier conference or journal</strong>, and <strong>solid research experience</strong>. Please email <a href="mailto:xianghci@hku.hk">xianghci@hku.hk</a> directly for individual consideration.</p>
-          <p>We continue to welcome <strong>postdoctoral enquiries, research assistants and visiting students funded by their home university</strong>. Please check the timing, funding and eligibility details <a href="/join-us/#positions">below</a>.</p>
-          <p>Our research lies at the intersection of <strong>HCI, AI and XR</strong>, including intelligent interactive systems, multimodal and embodied AI, spatial intelligence, and human–AI interaction for XR and smart glasses.</p>
-        </div>
+          <p class="status-tile__foot">Shortlisted applicants should expect to hear from us <strong>around February 2027</strong>.</p>
+        </article>
+
+        <article class="status-tile status-tile--selective" data-spatial-card>
+          <div class="status-tile__top">
+            <span class="status-pill status-pill--selective">HKU-PS Only</span>
+            <span class="status-tile__meta">2027 Clearing</span>
+          </div>
+          <h3>Exceptional Clearing Rounds</h3>
+          <p>Exceptionally competitive <strong>HKU-PS</strong> applicants are still welcome: First Class Honours from a <strong>global top-50 university or a leading undergraduate university in China</strong>, undergraduate <strong>GPA in the top 5% of your cohort</strong> (or <strong>within the top 10% if you have an extensive publication record</strong>), a <strong>published first-author paper at a top-tier conference or journal</strong>, and <strong>solid research experience</strong>.</p>
+          <div class="status-tile__actions">
+            <a class="status-link" href="/join-us/#clearing-rounds">Full checklist ↓</a>
+            <a class="status-link status-link--accent" href="mailto:xianghci@hku.hk">xianghci@hku.hk</a>
+          </div>
+        </article>
+
+        <article class="status-tile status-tile--open" data-spatial-card>
+          <div class="status-tile__top">
+            <span class="status-pill status-pill--open">Open</span>
+            <span class="status-tile__meta">Rolling Enquiries</span>
+          </div>
+          <h3>Postdoc · RA · Visiting</h3>
+          <p>We continue to welcome <strong>postdoctoral enquiries, research assistants and visiting students funded by their home university</strong>, as well as enquiries for future PhD recruitment cycles.</p>
+          <div class="status-tile__actions">
+            <a class="status-link" href="/join-us/#positions">View open routes ↓</a>
+            <a class="status-link" href="/join-us/#phd-criteria">Future PhD criteria ↓</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="status-topics reveal" aria-label="Core research topics">
+        <span class="status-topics__label">Research areas</span>
+        <span class="topic-pill">Human–Computer Interaction</span>
+        <span class="topic-pill">Intelligent Interactive Systems</span>
+        <span class="topic-pill">Multimodal &amp; Embodied AI</span>
+        <span class="topic-pill">Spatial Intelligence</span>
+        <span class="topic-pill">XR &amp; Smart Glasses</span>
       </div>
     </section>
 
@@ -75,7 +116,8 @@
         </div>
         <div class="why-join__context reveal">
           <p>The <a href="https://www.hku.hk/" target="_blank" rel="noreferrer">University of Hong Kong (HKU)</a> is one of the world’s leading research universities, with a highly international academic community and strong support for interdisciplinary research. The <a href="https://www.dase.hku.hk/" target="_blank" rel="noreferrer">Department of Data and Systems Engineering</a> brings together expertise in AI, data science, systems engineering, HCI, robotics, and automation.</p>
-          <p>HKU’s <a href="https://vision2026-2035.hku.hk/" target="_blank" rel="noreferrer">Vision for 2026–2035</a> connects teaching and learning, research, and knowledge exchange under a shared ambition: <strong>Leadership for Impact</strong>. That is a natural home for our aim to turn situated intelligence into systems that matter beyond the lab. The figures below draw on HKU’s <a href="https://www.cpao.hku.hk/firstandforemost/rankings" target="_blank" rel="noreferrer">First and Foremost institutional record</a> and the linked ranking providers. Rankings reviewed on 25 November 2026. Each entry shows its published edition. QS Asia is a regional ranking; the other figures below are global positions.</p>
+          <p>HKU’s <a href="https://vision2026-2035.hku.hk/" target="_blank" rel="noreferrer">Vision for 2026–2035</a> connects teaching and learning, research, and knowledge exchange under a shared ambition: <strong>Leadership for Impact</strong>—a natural home for turning situated intelligence into systems that matter beyond the lab.</p>
+          <p class="why-join__source-note">Figures below draw on HKU’s <a href="https://www.cpao.hku.hk/firstandforemost/rankings" target="_blank" rel="noreferrer">First and Foremost institutional record</a> and linked ranking providers. Rankings reviewed on 25 November 2026. Each entry shows its published edition; QS Asia is regional while all others are global positions.</p>
         </div>
       </div>
       <div class="why-join__showcase">
@@ -88,13 +130,26 @@
           <h3>Supported routes from PhD to early career.</h3>
           <div class="funding-paths">
             <article>
-              <span>PhD</span>
+              <div class="funding-paths__head">
+                <span>PhD</span>
+                <div class="funding-badges">
+                  <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/postgraduate_scholarships" target="_blank" rel="noreferrer">PGS</a>
+                  <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hku_presidential_phd_scholar_programme" target="_blank" rel="noreferrer">HKU-PS</a>
+                  <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme" target="_blank" rel="noreferrer">HKPFS</a>
+                </div>
+              </div>
               <h4>PhD funding routes</h4>
-              <p>The 2027 main round is closed. Our <a href="/join-us/#clearing-rounds">2027 clearing-round route</a> is reserved for exceptionally competitive HKU-PS applicants. For future recruitment cycles, successful candidates are normally supported through <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/postgraduate_scholarships" target="_blank" rel="noreferrer">Postgraduate Scholarships (PGS)</a>. Exceptional applicants may also compete for the <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hku_presidential_phd_scholar_programme" target="_blank" rel="noreferrer">HKU Presidential PhD Scholar Programme (HKU-PS)</a> and the <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme" target="_blank" rel="noreferrer">Hong Kong PhD Fellowship Scheme (HKPFS)</a>.</p>
-              <p>Self-funded PhD study may be considered in limited cases in future recruitment cycles; self-funded applications are not part of our 2027 HKU-PS clearing-round route. Please see <a href="/join-us/#faq-12">FAQ #12</a> for details.</p>
+              <p>The 2027 main round is closed; our <a href="/join-us/#clearing-rounds">2027 clearing-round route</a> is reserved for exceptionally competitive HKU-PS applicants. In future cycles, successful candidates are normally funded through <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/postgraduate_scholarships" target="_blank" rel="noreferrer">Postgraduate Scholarships (PGS)</a>, while exceptional candidates may also compete for <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hku_presidential_phd_scholar_programme" target="_blank" rel="noreferrer">HKU-PS</a> and <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme" target="_blank" rel="noreferrer">HKPFS</a>.</p>
+              <p>Self-funded study may be considered in limited cases in future cycles (not part of the 2027 clearing route; see <a href="/join-us/#faq-12">FAQ #12</a>).</p>
             </article>
             <article>
-              <span>Postdoctoral</span>
+              <div class="funding-paths__head">
+                <span>Postdoctoral</span>
+                <div class="funding-badges">
+                  <a href="https://www.ugc.edu.hk/eng/rgc/funding_opport/jrfs/" target="_blank" rel="noreferrer">RGC JRF</a>
+                  <a href="https://www.rss.hku.hk/" target="_blank" rel="noreferrer">HKU PRAP</a>
+                </div>
+              </div>
               <h4>Projects and fellowships</h4>
               <p>Alongside regular project funding, outstanding early-career researchers can pursue the <a href="https://www.ugc.edu.hk/eng/rgc/funding_opport/jrfs/" target="_blank" rel="noreferrer">RGC Junior Research Fellow (JRF) Scheme</a> and the <a href="https://www.rss.hku.hk/" target="_blank" rel="noreferrer">HKU Presidential Research Assistant Professor (PRAP) position</a>.</p>
             </article>
@@ -130,49 +185,157 @@
         <h2>Ways to join S<span class="sir-i">i</span>R.</h2>
         <aside class="opening-note">We welcome technically strong, curious researchers who want to build and evaluate intelligent interactive systems in real-world settings.</aside>
       </div>
-      <div class="opening-list reveal">
-        <article class="opening-row" id="phd">
-          <span class="opening-index">01</span>
-          <div class="prose">
-            <h3>PhD · 2027 main round closed</h3>
-            <p><strong>The main round for 2027 PhD entry is now closed.</strong> If you applied in the main round and have not received a shortlisting email, please consider your main-round application unsuccessful.</p>
-            <p>Applicants already shortlisted in the main round should expect to hear from us <strong>around February 2027</strong>.</p>
-            <div id="clearing-rounds">
-              <h4>2027 clearing rounds · Exceptional HKU-PS applicants</h4>
-              <p>We remain open to <strong>exceptionally competitive applicants for the HKU Presidential PhD Scholar Programme (HKU-PS)</strong> in the clearing rounds. Applicants must meet <strong>all</strong> of the following lab selection criteria:</p>
-              <ul>
-                <li>A <strong>First Class Honours bachelor’s degree (or equivalent)</strong> from a <strong>global top-50 university or a leading undergraduate university in China</strong>;</li>
-                <li>An undergraduate <strong>GPA in the top 5% of your cohort</strong> (or <strong>within the top 10% if you have an extensive publication record</strong>);</li>
-                <li><strong>At least one published first-author paper at a top-tier conference or journal</strong>; and</li>
-                <li><strong>Solid research experience</strong>.</li>
-              </ul>
-              <p>If you meet these criteria, please <strong>email me directly</strong> at <a href="mailto:xianghci@hku.hk">xianghci@hku.hk</a> for individual consideration. This limited route is for HKU-PS applicants, not a reopening of the main round or a self-funded application route.</p>
+
+      <div class="positions-stack reveal">
+        <article class="position-card" id="phd" data-spatial-card>
+          <div class="position-card__head">
+            <div class="position-card__title">
+              <span class="position-index">01</span>
+              <div>
+                <h3>PhD Admissions</h3>
+                <p class="position-card__sub">2027 main round closed · HKU-PS clearing rounds open</p>
+              </div>
             </div>
-            <p>The <a href="/join-us/#phd-criteria">general criteria below</a> are retained for future recruitment cycles; they do not replace the stricter 2027 clearing-round requirements.</p>
+            <span class="status-pill status-pill--selective">HKU-PS Clearing Only</span>
+          </div>
+
+          <div class="position-facts position-facts--two">
+            <div class="fact-box">
+              <span class="fact-box__label">Main Round Status</span>
+              <p><strong>The main round for 2027 PhD entry is now closed.</strong> If you applied in the main round and have not received a shortlisting email, please consider your main-round application unsuccessful.</p>
+            </div>
+            <div class="fact-box">
+              <span class="fact-box__label">Shortlisted Timeline</span>
+              <p>Applicants already shortlisted in the main round should expect to hear from us <strong>around February 2027</strong>.</p>
+            </div>
+          </div>
+
+          <div class="clearing-panel" id="clearing-rounds">
+            <div class="clearing-panel__head">
+              <div>
+                <span class="clearing-panel__tag">2027 Clearing Rounds · Strictly Selective</span>
+                <h4>Exceptional HKU-PS Applicants</h4>
+              </div>
+              <p>Open only to <strong>exceptionally competitive applicants for the HKU Presidential PhD Scholar Programme (HKU-PS)</strong>. Applicants must meet <strong>all</strong> four lab criteria:</p>
+            </div>
+
+            <div class="checklist-grid">
+              <div class="check-item">
+                <span class="check-item__num">01</span>
+                <div>
+                  <strong>Degree &amp; Institution</strong>
+                  <p>A <strong>First Class Honours bachelor’s degree (or equivalent)</strong> from a <strong>global top-50 university or a leading undergraduate university in China</strong>.</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-item__num">02</span>
+                <div>
+                  <strong>Cohort Standing</strong>
+                  <p>An undergraduate <strong>GPA in the top 5% of your cohort</strong> (or <strong>within the top 10% if you have an extensive publication record</strong>).</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-item__num">03</span>
+                <div>
+                  <strong>Top-Tier Publication</strong>
+                  <p><strong>At least one published first-author paper at a top-tier conference or journal</strong>.</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-item__num">04</span>
+                <div>
+                  <strong>Research Track Record</strong>
+                  <p><strong>Solid research experience</strong> demonstrating independent execution and depth.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="clearing-panel__foot">
+              <p>If you meet all criteria, please <strong>email me directly</strong> for individual consideration. This limited route is for HKU-PS applicants, not a reopening of the main round or a self-funded route. For future cycles, see the <a href="/join-us/#phd-criteria">general criteria below</a>.</p>
+              <a class="button button--teal position-cta" href="mailto:xianghci@hku.hk">Email xianghci@hku.hk</a>
+            </div>
           </div>
         </article>
-        <article class="opening-row" id="postdoc">
-          <span class="opening-index">02</span>
-          <div class="prose">
-            <h3>Postdoctoral positions</h3>
-            <p class="opening-meta">Annual start window: 1 September–1 November</p>
-            <p><strong>Postdoctoral start dates are limited to 1 September–1 November each year.</strong> Please contact <a href="mailto:xianghci@hku.hk">xianghci@hku.hk</a> <strong>at least eight months before your intended start date</strong>.</p>
-            <p>In your email, include your intended start date and research background, and complete the <a href="https://forms.gle/y2c8D5SQDq1c2nBt6" target="_blank" rel="noreferrer">Post-Doc / RA / Visiting application form</a>. We welcome strong researchers in HCI, AI and XR; funding and fellowship routes are outlined above.</p>
+
+        <article class="position-card" id="postdoc" data-spatial-card>
+          <div class="position-card__head">
+            <div class="position-card__title">
+              <span class="position-index">02</span>
+              <div>
+                <h3>Postdoctoral Positions</h3>
+                <p class="position-card__sub">HCI, AI, Spatial Intelligence &amp; XR · Project &amp; Fellowship Funding</p>
+              </div>
+            </div>
+            <span class="status-pill status-pill--open">Open · Rolling</span>
+          </div>
+
+          <div class="position-facts position-facts--two">
+            <div class="fact-box">
+              <span class="fact-box__label">Annual Start Window</span>
+              <p><strong>1 September–1 November each year</strong> (appointment start dates are limited to this window).</p>
+            </div>
+            <div class="fact-box">
+              <span class="fact-box__label">Advance Notice</span>
+              <p>Please contact us <strong>at least eight months before your intended start date</strong> to coordinate funding and fellowship timelines.</p>
+            </div>
+          </div>
+
+          <div class="position-card__foot">
+            <p>Include your intended start date and research background in your email, and submit the application form. Project funding, RGC JRF, and HKU PRAP fellowship routes are outlined <a href="/join-us/#why-hku">above</a>.</p>
+            <div class="position-actions">
+              <a class="button button--teal position-cta" href="https://forms.gle/y2c8D5SQDq1c2nBt6" target="_blank" rel="noreferrer">Application form</a>
+              <a class="button button--ghost position-cta" href="mailto:xianghci@hku.hk">Email xianghci@hku.hk</a>
+            </div>
           </div>
         </article>
-        <article class="opening-row" id="ra-visiting">
-          <span class="opening-index">03</span>
-          <div class="prose">
-            <h3>Research assistants and visiting students</h3>
-            <p><strong>We warmly welcome RA and visiting-student enquiries.</strong></p>
-            <ul>
-              <li><strong>RA applicants who require a visa for the placement:</strong> Unpaid roles (no salary or stipend).</li>
-              <li><strong>Current HKU undergraduate/postgraduate students or Hong Kong locals:</strong> Paid, part-time RA roles with modest remuneration and a limited budget.</li>
-              <li><strong>Visiting students:</strong> We warmly welcome students funded by their home university.</li>
-            </ul>
-            <p>All arrangements are subject to HKU approval and any required visa or work permissions. Please discuss your status and funding with us before making plans.</p>
-            <p>Normally <strong>at least three months</strong>. Shorter or remote projects may be considered for students in HCI labs or with a supervisor’s recommendation. Strong performance may support consideration in <strong>future PhD recruitment cycles</strong>; it does not reopen the 2027 main round or waive the <a href="/join-us/#clearing-rounds">HKU-PS clearing-round criteria</a>.</p>
-            <p>Submit the <a href="https://forms.gle/y2c8D5SQDq1c2nBt6" target="_blank" rel="noreferrer">Post-Doc / RA / Visiting application form</a> and email <a href="mailto:xianghci@hku.hk">xianghci@hku.hk</a> with your availability and circumstances.</p>
+
+        <article class="position-card" id="ra-visiting" data-spatial-card>
+          <div class="position-card__head">
+            <div class="position-card__title">
+              <span class="position-index">03</span>
+              <div>
+                <h3>Research Assistants &amp; Visiting Students</h3>
+                <p class="position-card__sub">Hands-on systems &amp; research placements at Room HW-107</p>
+              </div>
+            </div>
+            <span class="status-pill status-pill--open">Open · Year-Round</span>
+          </div>
+
+          <div class="track-grid">
+            <div class="track-card">
+              <span class="track-card__tag">Visa-Required RA</span>
+              <h4>Unpaid Placement</h4>
+              <p><strong>RA applicants who require a visa for the placement:</strong> Unpaid roles (no salary or stipend).</p>
+            </div>
+            <div class="track-card">
+              <span class="track-card__tag track-card__tag--teal">HKU / HK Locals</span>
+              <h4>Paid Part-Time RA</h4>
+              <p><strong>Current HKU undergraduate/postgraduate students or Hong Kong locals:</strong> Paid, part-time RA roles with modest remuneration and a limited budget.</p>
+            </div>
+            <div class="track-card">
+              <span class="track-card__tag track-card__tag--amber">Visiting Students</span>
+              <h4>Home-Funded Visit</h4>
+              <p><strong>Visiting students:</strong> We warmly welcome students funded by their home university.</p>
+            </div>
+          </div>
+
+          <div class="position-facts position-facts--two">
+            <div class="fact-box">
+              <span class="fact-box__label">Typical Duration</span>
+              <p>Normally <strong>at least three months</strong>. Shorter or remote projects may be considered for students in HCI labs or with a supervisor’s recommendation.</p>
+            </div>
+            <div class="fact-box">
+              <span class="fact-box__label">Approvals &amp; PhD Path</span>
+              <p>All arrangements are <strong>subject to HKU approval</strong> and required visa/work permissions. Strong performance may support <strong>future PhD recruitment cycles</strong> (does not reopen 2027 main round or waive <a href="/join-us/#clearing-rounds">HKU-PS clearing criteria</a>).</p>
+            </div>
+          </div>
+
+          <div class="position-card__foot">
+            <p>Submit the Post-Doc / RA / Visiting application form and email us with your availability, status, and funding details before making travel plans.</p>
+            <div class="position-actions">
+              <a class="button button--teal position-cta" href="https://forms.gle/y2c8D5SQDq1c2nBt6" target="_blank" rel="noreferrer">Application form</a>
+              <a class="button button--ghost position-cta" href="mailto:xianghci@hku.hk">Email xianghci@hku.hk</a>
+            </div>
           </div>
         </article>
       </div>
@@ -208,31 +371,60 @@
 
     <section class="section section--white join-feature join-feature--reverse" id="phd-criteria">
       <div class="join-feature__content">
-        <span class="eyebrow">General PhD criteria · Future cycles</span>
+        <span class="eyebrow">General PhD criteria · Future cycles (Non-HKPFS / Non-HKU-PS)</span>
         <h2>Academic background and research evidence.</h2>
-        <p class="lede">The 2027 main round is closed. The following general lab criteria are for future recruitment cycles. Applicants to the 2027 HKU-PS clearing rounds must instead meet the <a href="/join-us/#clearing-rounds">stricter criteria above</a>.</p>
-        <div class="admission-cards reveal">
-          <article data-spatial-card>
-            <h3>Required undergraduate background</h3>
-            <p><strong>Applicants must hold a bachelor’s degree with First Class Honours (or equivalent)</strong> from at least one of the following:</p>
-            <ul>
-              <li>A <strong>Project 985 university</strong> in China;</li>
-              <li>A university ranked in the <strong>global top 100</strong>; or</li>
-              <li>A university ranked in the <strong>global top 50 in the relevant subject</strong>.</li>
-            </ul>
-            <p>These are <strong>our lab’s PhD selection requirements</strong>, in addition to HKU’s formal admission requirements. A Master’s degree does not replace the required undergraduate background.</p>
+        <p class="lede">The 2027 main round is closed. The criteria below define our lab’s <strong>standard baseline for future PhD recruitment cycles</strong> (distinct from HKPFS / HKU-PS). Applicants to the 2027 HKU-PS clearing rounds must instead meet the <a href="/join-us/#clearing-rounds">stricter clearing criteria above</a>.</p>
+
+        <div class="criteria-grid reveal">
+          <article class="criteria-card" data-spatial-card>
+            <div class="criteria-card__head">
+              <span class="criteria-badge">Mainland China Undergrad</span>
+              <span class="criteria-req">Required</span>
+            </div>
+            <h3>Project 985 University</h3>
+            <p>Applicants who completed their undergraduate degree in Mainland China must graduate from a <strong>Project 985 university</strong>.</p>
+            <p class="criteria-card__sub">In rare, exceptional cases, a <strong>Double First-Class (双一流) discipline at a top Project 211 university</strong> may be considered.</p>
           </article>
-          <article data-spatial-card>
-            <h3>Preferred research evidence</h3>
-            <p>Ideally, applicants will have <strong>at least one already-published, first-author paper in IEEE TVCG or another top-tier conference or journal</strong>. This is a preferred qualification, not a mandatory publication requirement.</p>
-            <p>We value technical depth, research fit and the ability to explain and defend your own contribution.</p>
+
+          <article class="criteria-card" data-spatial-card>
+            <div class="criteria-card__head">
+              <span class="criteria-badge">Overseas / Intl Undergrad</span>
+              <span class="criteria-req">Required</span>
+            </div>
+            <h3>Global Top 100</h3>
+            <p>Applicants with an overseas or international undergraduate degree must graduate from a university ranked in the <strong>global top 100 overall</strong>, or ranked in the <strong>global top 100 in a relevant subject</strong>.</p>
           </article>
-          <article data-spatial-card>
-            <h3>Scholarship routes</h3>
-            <p>For future PhD recruitment cycles, exceptional candidates may be considered for the <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hku_presidential_phd_scholar_programme" target="_blank" rel="noreferrer">HKU Presidential PhD Scholar Programme (HKU-PS)</a> and the <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme" target="_blank" rel="noreferrer">Hong Kong PhD Fellowship Scheme (HKPFS)</a>.</p>
+
+          <article class="criteria-card criteria-card--metric" data-spatial-card>
+            <div class="criteria-card__head">
+              <span class="criteria-badge">Academic Standing</span>
+              <span class="criteria-req">Strictly Required</span>
+            </div>
+            <div class="criteria-metric">
+              <strong>&gt; 3.6<span> / 4.0</span></strong>
+              <span>Undergraduate GPA</span>
+            </div>
+            <p>An undergraduate <strong>GPA above 3.6/4.0</strong> (or equivalent First Class Honours standing) is required. A Master’s degree does not replace the undergraduate background or GPA requirement.</p>
+          </article>
+
+          <article class="criteria-card" data-spatial-card>
+            <div class="criteria-card__head">
+              <span class="criteria-badge criteria-badge--teal">Research Evidence</span>
+              <span class="criteria-req criteria-req--pref">Strongly Preferred</span>
+            </div>
+            <h3>Solid First-Author Paper</h3>
+            <p>Strong preference for applicants with <strong>at least one solid first-author publication</strong> at a reputable peer-reviewed conference or journal (e.g., CHI, UIST, IEEE VR, ISMAR, TVCG, UbiComp, or closely related venues).</p>
+            <p class="criteria-card__sub">This is a preferred qualification rather than a hard requirement—we closely evaluate technical depth, research fit, and your ability to explain and defend your contribution.</p>
           </article>
         </div>
-        <p class="funding-note">Most successful applicants are offered <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/postgraduate_scholarships" target="_blank" rel="noreferrer">Postgraduate Scholarships (PGS)</a>, <strong>unless they have external funding or are supported through joint programmes</strong>.</p>
+
+        <div class="funding-strip reveal">
+          <div>
+            <span class="funding-strip__eyebrow">Funding &amp; Competitive Fellowships · Future Cycles</span>
+            <p>Most successful candidates are funded through <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/postgraduate_scholarships" target="_blank" rel="noreferrer">Postgraduate Scholarships (PGS)</a>, unless externally funded or supported via joint programmes. Exceptionally strong candidates may also be nominated for <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hku_presidential_phd_scholar_programme" target="_blank" rel="noreferrer">HKU-PS</a> and <a href="https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme" target="_blank" rel="noreferrer">HKPFS</a> (which carry higher competitive thresholds than the general baseline above).</p>
+          </div>
+          <p class="funding-strip__note">All criteria above are <strong>our lab’s PhD selection requirements</strong>, in addition to HKU’s formal Graduate School admission requirements.</p>
+        </div>
       </div>
       <figure class="join-feature__media reveal">
         <img src="assets/campus/law-pond.webp" alt="Pond lilies at The University of Hong Kong">
@@ -240,7 +432,7 @@
       </figure>
     </section>
 
-    <section class="section" id="faq">
+    <section class="section section--tint" id="faq">
       <div class="faq-header">
         <div>
           <span class="eyebrow join-label">FAQ</span>
@@ -251,20 +443,40 @@
           <button type="button" class="filter-chip" data-faq-collapse>Collapse all</button>
         </div>
       </div>
+
+      <div class="filter-bar faq-filter-bar" role="group" aria-label="Filter FAQ by topic">
+        <button type="button" class="filter-chip" data-faq-filter="all" aria-pressed="true">All (13)</button>
+        <button type="button" class="filter-chip" data-faq-filter="admissions" aria-pressed="false">Admissions &amp; Funding</button>
+        <button type="button" class="filter-chip" data-faq-filter="research" aria-pressed="false">Research &amp; Publishing</button>
+        <button type="button" class="filter-chip" data-faq-filter="culture" aria-pressed="false">Supervision &amp; Lab Life</button>
+      </div>
+
       <div class="faq reveal">
-        <details><summary>1. What is your supervision style?</summary><p>I would closely support most <strong>first- and second-year students</strong> to help establish strong research habits and a solid foundation. As you progress and gain confidence, I gradually transition to a more hands-off approach, encouraging independence and ownership of your research. <strong>I will not continuously supply ideas for your PhD project.</strong> Although I will be closely involved in discussions, the PhD is not meant to be a process of executing pre-assigned tasks. You are encouraged to develop your own research direction and articulate why it is valuable.</p><p>Above all, my job is to support your success in your future career—a principle my own PhD supervisor shared with me when I joined Cambridge—and I will do my best to help make that happen. I also strongly value diversity, equality, and inclusion. If you have any concerns, please raise them: see it, say it, sorted!</p></details>
-        <details><summary>2. What are the lab’s PhD selection requirements?</summary><p><strong>For the 2027 clearing rounds, only exceptionally competitive HKU-PS applicants are considered.</strong> A first-class bachelor’s degree (or equivalent) from a global top-50 university or a leading undergraduate university in China, a top-5% undergraduate GPA (or top 10% with an extensive publication record), a published first-author top-tier paper, and solid research experience are all required. Please <a href="mailto:xianghci@hku.hk">email me directly</a>; see the <a href="/join-us/#clearing-rounds">clearing-round criteria</a>.</p><p><strong>The general requirements below apply to future recruitment cycles, not to the 2027 clearing rounds.</strong></p><p><strong>Applicants must hold a bachelor’s degree with First Class Honours (or equivalent)</strong> from at least one of the following:</p><ul><li>A <strong>Project 985 university</strong> in China;</li><li>A university ranked in the <strong>global top 100</strong>; or</li><li>A university ranked in the <strong>global top 50 in the relevant subject</strong>.</li></ul><p>These are <strong>our lab’s PhD selection requirements</strong>, in addition to HKU’s formal admission requirements. A Master’s degree does not replace the required undergraduate background.</p><p>Ideally, applicants will have <strong>at least one already-published, first-author paper in IEEE TVCG or another top-tier conference or journal</strong>. This is a preferred qualification, not a mandatory publication requirement.</p><p>Research potential, technical depth, creativity and long-term fit remain central to our assessment. If you have publications or projects, I will read them carefully and ask about both the research ideas and your technical contribution.</p><p>The 2027 main round is closed; please see the <a href="/join-us/#recruitment-status">current recruitment status</a>.</p></details>
-        <details><summary>3. When will I hear about my application?</summary><p><strong>The main round for 2027 PhD entry is now closed.</strong> If you applied in the main round and have not received a shortlisting email, please consider your main-round application unsuccessful.</p><p>Applicants already shortlisted in the main round should expect to hear from us <strong>around February 2027</strong>.</p><p>For the 2027 clearing rounds, exceptionally competitive HKU-PS applicants meeting <a href="/join-us/#clearing-rounds">all clearing-round criteria</a> are welcome to <a href="mailto:xianghci@hku.hk">email me directly</a> for individual consideration.</p><p>For postdoctoral enquiries, please contact me at least eight months before your intended start date; appointments can begin only between 1 September and 1 November each year. RA and home-university-funded visiting students are also welcome to <a href="/join-us/#ra-visiting">get in touch</a>.</p><p>To be fair to all applicants, I cannot provide detailed feedback on individual PhD research proposals. Shortlisted candidates may discuss research directions with me as part of the selection process.</p></details>
-        <details><summary>4. Can I collaborate with other students/researchers, including those from other universities?</summary><p>Yes, but <strong>usually not during your first year</strong>. During this period, the focus should be on developing strong independent research skills. Once you have established a solid level of independence, collaborations outside the group or university are highly encouraged. In practice, <strong>after submitting your first solo piece of work (co-authored only with me)</strong> is typically a good milestone for making this transition.</p></details>
-        <details><summary>5. What are the graduation requirements?</summary><p>In short: <strong>at least three solid, independent research projects that can be woven into a coherent and compelling PhD thesis</strong>—one that convinces both your examiners and me that “yes and congratulations, you should be a Dr. now!”</p><p>Keep writing. Keep polishing. Keep submitting. <strong>If I am satisfied with your work, it is not necessary for every piece to be accepted or published.</strong> The reasoning is explained below.</p></details>
-        <details><summary>6. Do publications matter?</summary><p>I am well aware that peer review can be something of a lottery. Not getting a paper accepted does not define your ability as a researcher. <strong>I do not require a specific number of CCF-A/B/C or CORE-A/A* (or equivalent) papers for graduation.</strong> While strong publications are often beneficial for your career—and yes, the counting game exists and isn’t disappearing anytime soon—I strongly dislike reducing PhD training to paper counts.</p></details>
-        <details><summary>7. Which venues are we expected to submit to?</summary><p>While CCF/CORE rankings themselves are not a priority, it is important to submit your work to the most relevant research community. Publishing in a venue where the audience is unfamiliar with or uninterested in your topic is rarely beneficial. In general, we aim for <strong>SIGCHI- or VGTC-sponsored conferences</strong>, as well as other closely related journals. Venues such as <strong>CHI, UIST, TOCHI, IEEE VR, ISMAR, and TVCG</strong> are typically regarded as the most prestigious in our field.</p><p>That said, smaller but core venues are equally valued when they are the right fit for the work—for example, <strong>SUI, VRST, DIS, ISS, CSCW, UbiComp</strong>, and related conferences/journals. The key principle is relevance and impact within the appropriate community, rather than venue rankings alone.</p></details>
-        <details><summary>8. Are there group activities?</summary><p>Yes. We value a supportive group culture. We hold <strong>weekly or bi-weekly group meetings</strong>, along with other academic and social activities. We also care about life outside of work and aim to maintain a healthy balance. Any group member is encouraged to organise their interesting events.</p></details>
-        <details><summary>9. Am I encouraged to pursue internships or visit other research labs?</summary><p>Absolutely! I strongly encourage every PhD student in my group to spend time—<strong>at least once during the PhD (3 months or longer)</strong>—in industry or at another strong research lab. I’m happy to help with planning, applications, or connections.</p></details>
-        <details><summary>10. Can I attend conferences?</summary><p>Yes. <strong>All students with first-authored full papers are expected to present their work in person</strong>, and I will provide funding for this. Ideally, <strong>each student should attend at least one conference per year</strong>. Being active and visible within your research community is an important part of PhD training.</p></details>
-        <details><summary>11. Do I need to be involved in industry-sponsored (collaborative) projects?</summary><p>If your funding (partially or fully) comes from my industry-sponsored or collaborative projects, then <strong>participation in such projects is expected</strong>. If you are supported by your own funding (e.g., a fellowship or scholarship), the situation is much more flexible. In this case, I would appreciate your support for collaborative projects when appropriate, but <strong>it is not mandatory</strong>. You are always welcome to say, “Sorry, I’m not interested in this project!”</p></details>
-        <details id="faq-12"><summary>12. Can I be self-funded?</summary><p><strong>The 2027 main round is closed. Self-funded applications are not accepted through our 2027 clearing-round route.</strong> That route is reserved for <a href="/join-us/#clearing-rounds">exceptionally competitive HKU-PS applicants</a>. The self-funding information below applies only to future recruitment cycles.</p><p>Yes, although this is uncommon. Self-funded arrangements may be considered in cases where you are highly motivated to join our lab but funding is limited. Please think carefully before choosing this option. <strong>A PhD is a 3-to-4-year commitment</strong>, and academia is ultimately a job—just as a PhD is a degree. You should consider self-funding only if you have a genuine passion for the field and intend to continue working in this area in the future.</p><p><strong>Even if you are self-funded, you must still meet the lab’s PhD selection requirements, the Department’s minimum admission requirements and the lab’s standard graduation expectations; these requirements are not relaxed.</strong></p><p>In some cases, I may also consider offering additional financial support, such as hiring you as a part-time RA, to help partially offset the costs where possible.</p></details>
-        <details><summary>13. What if I have other questions?</summary><p>Just ask!</p></details>
+        <details data-faq-cat="culture"><summary><span class="faq-q"><span class="faq-num">1.</span><span>What is your supervision style?</span></span><span class="faq-tag">Supervision</span></summary><p>I would closely support most <strong>first- and second-year students</strong> to help establish strong research habits and a solid foundation. As you progress and gain confidence, I gradually transition to a more hands-off approach, encouraging independence and ownership of your research. <strong>I will not continuously supply ideas for your PhD project.</strong> Although I will be closely involved in discussions, the PhD is not meant to be a process of executing pre-assigned tasks. You are encouraged to develop your own research direction and articulate why it is valuable.</p><p>Above all, my job is to support your success in your future career—a principle my own PhD supervisor shared with me when I joined Cambridge—and I will do my best to help make that happen. I also strongly value diversity, equality, and inclusion. If you have any concerns, please raise them: see it, say it, sorted!</p></details>
+
+        <details data-faq-cat="admissions"><summary><span class="faq-q"><span class="faq-num">2.</span><span>What are the lab’s PhD selection requirements?</span></span><span class="faq-tag">Admissions</span></summary><p><strong>For the 2027 clearing rounds, only exceptionally competitive HKU-PS applicants are considered.</strong> A first-class bachelor’s degree (or equivalent) from a global top-50 university or a leading undergraduate university in China, a top-5% undergraduate GPA (or top 10% with an extensive publication record), a published first-author top-tier paper, and solid research experience are all required. Please <a href="mailto:xianghci@hku.hk">email me directly</a>; see the <a href="/join-us/#clearing-rounds">clearing-round criteria</a>.</p><p><strong>The general baseline requirements below apply to future recruitment cycles (non-HKPFS / non-HKU-PS), not to the 2027 clearing rounds:</strong></p><ul><li><strong>Mainland China undergraduate:</strong> A bachelor’s degree from a <strong>Project 985 university</strong> (in rare, exceptional cases, a <strong>Double First-Class discipline at a top Project 211 university</strong> may be considered);</li><li><strong>Overseas / international undergraduate:</strong> A bachelor’s degree from a university ranked in the <strong>global top 100 overall</strong>, or ranked in the <strong>global top 100 in a relevant subject</strong>;</li><li><strong>GPA:</strong> Strictly <strong>above 3.6/4.0</strong> (or equivalent First Class Honours standing);</li><li><strong>Publications (preferred):</strong> Strong preference for <strong>solid first-author publication(s)</strong> at reputable peer-reviewed conferences or journals (preferred qualification, not a mandatory requirement).</li></ul><p>These are <strong>our lab’s PhD selection requirements</strong>, in addition to HKU’s formal admission requirements. A Master’s degree does not replace the required undergraduate background or GPA. Research potential, technical depth, creativity and long-term fit remain central to our assessment. The 2027 main round is closed; please see the <a href="/join-us/#recruitment-status">current recruitment status</a>.</p></details>
+
+        <details data-faq-cat="admissions"><summary><span class="faq-q"><span class="faq-num">3.</span><span>When will I hear about my application?</span></span><span class="faq-tag">Admissions</span></summary><p><strong>The main round for 2027 PhD entry is now closed.</strong> If you applied in the main round and have not received a shortlisting email, please consider your main-round application unsuccessful.</p><p>Applicants already shortlisted in the main round should expect to hear from us <strong>around February 2027</strong>.</p><p>For the 2027 clearing rounds, exceptionally competitive HKU-PS applicants meeting <a href="/join-us/#clearing-rounds">all clearing-round criteria</a> are welcome to <a href="mailto:xianghci@hku.hk">email me directly</a> for individual consideration.</p><p>For postdoctoral enquiries, please contact me at least eight months before your intended start date; appointments can begin only between 1 September and 1 November each year. RA and home-university-funded visiting students are also welcome to <a href="/join-us/#ra-visiting">get in touch</a>.</p><p>To be fair to all applicants, I cannot provide detailed feedback on individual PhD research proposals. Shortlisted candidates may discuss research directions with me as part of the selection process.</p></details>
+
+        <details data-faq-cat="research"><summary><span class="faq-q"><span class="faq-num">4.</span><span>Can I collaborate with other students/researchers, including those from other universities?</span></span><span class="faq-tag">Research</span></summary><p>Yes, but <strong>usually not during your first year</strong>. During this period, the focus should be on developing strong independent research skills. Once you have established a solid level of independence, collaborations outside the group or university are highly encouraged. In practice, <strong>after submitting your first solo piece of work (co-authored only with me)</strong> is typically a good milestone for making this transition.</p></details>
+
+        <details data-faq-cat="research"><summary><span class="faq-q"><span class="faq-num">5.</span><span>What are the graduation requirements?</span></span><span class="faq-tag">Research</span></summary><p>In short: <strong>at least three solid, independent research projects that can be woven into a coherent and compelling PhD thesis</strong>—one that convinces both your examiners and me that “yes and congratulations, you should be a Dr. now!”</p><p>Keep writing. Keep polishing. Keep submitting. <strong>If I am satisfied with your work, it is not necessary for every piece to be accepted or published.</strong> The reasoning is explained below.</p></details>
+
+        <details data-faq-cat="research"><summary><span class="faq-q"><span class="faq-num">6.</span><span>Do publications matter?</span></span><span class="faq-tag">Publishing</span></summary><p>I am well aware that peer review can be something of a lottery. Not getting a paper accepted does not define your ability as a researcher. <strong>I do not require a specific number of CCF-A/B/C or CORE-A/A* (or equivalent) papers for graduation.</strong> While strong publications are often beneficial for your career—and yes, the counting game exists and isn’t disappearing anytime soon—I strongly dislike reducing PhD training to paper counts.</p></details>
+
+        <details data-faq-cat="research"><summary><span class="faq-q"><span class="faq-num">7.</span><span>Which venues are we expected to submit to?</span></span><span class="faq-tag">Publishing</span></summary><p>While CCF/CORE rankings themselves are not a priority, it is important to submit your work to the most relevant research community. Publishing in a venue where the audience is unfamiliar with or uninterested in your topic is rarely beneficial. In general, we aim for <strong>SIGCHI- or VGTC-sponsored conferences</strong>, as well as other closely related journals. Venues such as <strong>CHI, UIST, TOCHI, IEEE VR, ISMAR, and TVCG</strong> are typically regarded as the most prestigious in our field.</p><p>That said, smaller but core venues are equally valued when they are the right fit for the work—for example, <strong>SUI, VRST, DIS, ISS, CSCW, UbiComp</strong>, and related conferences/journals. The key principle is relevance and impact within the appropriate community, rather than venue rankings alone.</p></details>
+
+        <details data-faq-cat="culture"><summary><span class="faq-q"><span class="faq-num">8.</span><span>Are there group activities?</span></span><span class="faq-tag">Lab Life</span></summary><p>Yes. We value a supportive group culture. We hold <strong>weekly or bi-weekly group meetings</strong>, along with other academic and social activities. We also care about life outside of work and aim to maintain a healthy balance. Any group member is encouraged to organise their interesting events.</p></details>
+
+        <details data-faq-cat="culture"><summary><span class="faq-q"><span class="faq-num">9.</span><span>Am I encouraged to pursue internships or visit other research labs?</span></span><span class="faq-tag">Lab Life</span></summary><p>Absolutely! I strongly encourage every PhD student in my group to spend time—<strong>at least once during the PhD (3 months or longer)</strong>—in industry or at another strong research lab. I’m happy to help with planning, applications, or connections.</p></details>
+
+        <details data-faq-cat="research"><summary><span class="faq-q"><span class="faq-num">10.</span><span>Can I attend conferences?</span></span><span class="faq-tag">Publishing</span></summary><p>Yes. <strong>All students with first-authored full papers are expected to present their work in person</strong>, and I will provide funding for this. Ideally, <strong>each student should attend at least one conference per year</strong>. Being active and visible within your research community is an important part of PhD training.</p></details>
+
+        <details data-faq-cat="admissions"><summary><span class="faq-q"><span class="faq-num">11.</span><span>Do I need to be involved in industry-sponsored (collaborative) projects?</span></span><span class="faq-tag">Funding</span></summary><p>If your funding (partially or fully) comes from my industry-sponsored or collaborative projects, then <strong>participation in such projects is expected</strong>. If you are supported by your own funding (e.g., a fellowship or scholarship), the situation is much more flexible. In this case, I would appreciate your support for collaborative projects when appropriate, but <strong>it is not mandatory</strong>. You are always welcome to say, “Sorry, I’m not interested in this project!”</p></details>
+
+        <details id="faq-12" data-faq-cat="admissions"><summary><span class="faq-q"><span class="faq-num">12.</span><span>Can I be self-funded?</span></span><span class="faq-tag">Funding</span></summary><p><strong>The 2027 main round is closed. Self-funded applications are not accepted through our 2027 clearing-round route.</strong> That route is reserved for <a href="/join-us/#clearing-rounds">exceptionally competitive HKU-PS applicants</a>. The self-funding information below applies only to future recruitment cycles.</p><p>Yes, although this is uncommon. Self-funded arrangements may be considered in cases where you are highly motivated to join our lab but funding is limited. Please think carefully before choosing this option. <strong>A PhD is a 3-to-4-year commitment</strong>, and academia is ultimately a job—just as a PhD is a degree. You should consider self-funding only if you have a genuine passion for the field and intend to continue working in this area in the future.</p><p><strong>Even if you are self-funded, you must still meet the lab’s PhD selection requirements, the Department’s minimum admission requirements and the lab’s standard graduation expectations; these requirements are not relaxed.</strong></p><p>In some cases, I may also consider offering additional financial support, such as hiring you as a part-time RA, to help partially offset the costs where possible.</p></details>
+
+        <details data-faq-cat="culture"><summary><span class="faq-q"><span class="faq-num">13.</span><span>What if I have other questions?</span></span><span class="faq-tag">Lab Life</span></summary><p>Just ask! Feel free to reach out to <a href="mailto:xianghci@hku.hk">xianghci@hku.hk</a>.</p></details>
       </div>
     </section>
 
@@ -272,40 +484,56 @@
       <div class="reading-section__intro">
         <span class="eyebrow join-label">Recommended readings</span>
         <h2>Read before you begin.</h2>
+        <p class="reading-section__lede">Normally, you should have read most of these foundational books and papers before starting a research project with us.</p>
         <figure class="reading-photo reveal">
           <img src="assets/campus/main-building-6-reading.jpg" alt="A quiet courtyard beside the HKU Main Building">
           <figcaption>Main Building 6 · HKU Wallpaper Gallery</figcaption>
         </figure>
       </div>
-      <div class="prose">
-        <p>If you’re interested in collaborating with me on a research project, <a href="https://www.jarrodknibbe.info/research-projects-building" target="_blank" rel="noreferrer">Dr. Jarrod Knibbe’s blog</a> is a good place to start. UW <a href="https://makeabilitylab.cs.washington.edu/" target="_blank" rel="noreferrer">Makeability Lab</a>, led by Professor Jon Froehlich, also has a great <a href="https://docs.google.com/document/d/1YiiDsfpiolpXjUTj8xWrQwQQUzqrfqT9bocOpaYDrtI/edit?usp=sharing" target="_blank" rel="noreferrer">Lab Handbook</a>.</p>
-        <p>Normally, you should have read most of these before you conduct any research with me.</p>
-        <ol class="reading-list">
-          <li><a href="https://docs.google.com/document/d/1_FE08_fpGvunhrLy9z_xCJJidulmC9kfBIPDrfxVpCM/edit?tab=t.0#heading=h.sgdg19nquaj" target="_blank" rel="noreferrer"><cite>Stanford HCI Qual Exam Reading List</cite></a><span class="citation-meta">Stanford HCI Group · Qualifying-exam reading list <span class="open-access-label">Open access</span></span></li>
-          <li><a href="https://global.oup.com/academic/product/introduction-to-human-computer-interaction-9780192864543" target="_blank" rel="noreferrer"><cite>Introduction to Human-Computer Interaction</cite></a><span class="citation-meta">Kasper Hornbæk, Per Ola Kristensson &amp; Antti Oulasvirta · Oxford University Press <span class="open-access-label">Open access</span></span></li>
-          <li><a href="https://dl.acm.org/doi/abs/10.1145/2907069" target="_blank" rel="noreferrer"><cite>Research Contributions in Human-Computer Interaction</cite></a><span class="citation-meta">Jacob O. Wobbrock &amp; Julie A. Kientz · ACM Interactions · 2016</span></li>
-          <li><a href="https://link.springer.com/book/10.1007/978-3-319-26633-6" target="_blank" rel="noreferrer"><cite>Modern Statistical Methods for HCI</cite></a><span class="citation-meta">Judy Robertson &amp; Maurits Kaptein (eds.) · Springer · 2016</span></li>
-          <li><a href="https://www.sciencedirect.com/book/monograph/9780128053904/research-methods-in-human-computer-interaction" target="_blank" rel="noreferrer"><cite>Research Methods in Human-Computer Interaction</cite></a><span class="citation-meta">Jonathan Lazar, Jinjuan Heidi Feng &amp; Harry Hochheiser · Morgan Kaufmann · 2nd ed., 2017</span></li>
-          <li><a href="https://dl.acm.org/doi/book/10.1145/3617448" target="_blank" rel="noreferrer"><cite>Pick, Click, Flick!: The Story of Interaction Techniques</cite></a><span class="citation-meta">Brad A. Myers · ACM Books · 2024</span></li>
-          <li><a href="https://global.oup.com/academic/product/computational-interaction-9780198799603" target="_blank" rel="noreferrer"><cite>Computational Interaction</cite></a><span class="citation-meta">Antti Oulasvirta, Per Ola Kristensson, Xiaojun Bi &amp; Andrew Howes (eds.) · Oxford University Press · 2018</span></li>
-          <li><a href="https://www.cambridge.org/core/books/bayesian-methods-for-interaction-and-design/721123C200F67FD94DA8DDFD561162A8" target="_blank" rel="noreferrer"><cite>Bayesian Methods for Interaction and Design</cite></a><span class="citation-meta">John H. Williamson, Antti Oulasvirta, Per Ola Kristensson &amp; Nikola Banovic (eds.) · Cambridge University Press · 2022</span></li>
-          <li><a href="https://www.nngroup.com/books/design-everyday-things-revised/" target="_blank" rel="noreferrer"><cite>The Design of Everyday Things</cite></a><span class="citation-meta">Don Norman · Revised and expanded edition · Basic Books</span></li>
-          <li><a href="https://ixdf.org/literature" target="_blank" rel="noreferrer"><cite>The Encyclopedia of Human–Computer Interaction</cite></a><span class="citation-meta">Interaction Design Foundation · Online reference collection <span class="open-access-label">Open access</span></span></li>
-          <li><a href="https://www.emerald.com/fthci" target="_blank" rel="noreferrer"><cite>Foundations and Trends® in Human–Computer Interaction</cite></a><span class="citation-meta">Emerald Publishing · Research monograph series</span></li>
-          <li><a href="https://www.google.co.uk/books/edition/3D_User_Interfaces/fxWSDgAAQBAJ" target="_blank" rel="noreferrer"><cite>3D User Interfaces: Theory and Practice</cite></a><span class="citation-meta">Joseph J. LaViola Jr., Ernst Kruijff, Ryan P. McMahan, Doug A. Bowman &amp; Ivan P. Poupyrev · 2nd ed., Addison-Wesley · 2017</span></li>
-          <li><a href="https://taejunkim.com/posts" target="_blank" rel="noreferrer"><cite>Taejun Kim’s HCI Posts</cite></a><span class="citation-meta">Taejun Kim · Online essays and research notes <span class="open-access-label">Open access</span></span></li>
-          <li><a href="https://www.shengdongzhao.com/book/" target="_blank" rel="noreferrer"><cite>Navigate the World of HCI Research: A Fresh Researcher’s Roadmap to Architectural and Intellectual Excellence</cite></a><span class="citation-meta">Shengdong Zhao · Online book <span class="open-access-label">Open access</span></span></li>
+      <div class="reading-content">
+        <div class="quickstart-grid reveal">
+          <a class="quickstart-card" href="https://www.jarrodknibbe.info/research-projects-building" target="_blank" rel="noreferrer" data-spatial-card>
+            <span class="quickstart-card__tag">Start Here · Guide</span>
+            <h3>Dr. Jarrod Knibbe’s Research Blog</h3>
+            <p>A practical guide to framing and building HCI research projects from idea to paper.</p>
+          </a>
+          <a class="quickstart-card" href="https://docs.google.com/document/d/1YiiDsfpiolpXjUTj8xWrQwQQUzqrfqT9bocOpaYDrtI/edit?usp=sharing" target="_blank" rel="noreferrer" data-spatial-card>
+            <span class="quickstart-card__tag">Start Here · Handbook</span>
+            <h3>UW Makeability Lab Handbook</h3>
+            <p>Led by Prof. Jon Froehlich—a clear, generous handbook on lab habits and PhD life.</p>
+          </a>
+        </div>
+
+        <ol class="reading-list reading-grid reveal">
+          <li><a href="https://docs.google.com/document/d/1_FE08_fpGvunhrLy9z_xCJJidulmC9kfBIPDrfxVpCM/edit?tab=t.0#heading=h.sgdg19nquaj" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">01</span><span class="open-access-label">Open access</span></span><cite>Stanford HCI Qual Exam Reading List</cite><span class="citation-meta">Stanford HCI Group · Qualifying-exam reading list</span></a></li>
+          <li><a href="https://global.oup.com/academic/product/introduction-to-human-computer-interaction-9780192864543" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">02</span><span class="open-access-label">Open access</span></span><cite>Introduction to Human-Computer Interaction</cite><span class="citation-meta">Kasper Hornbæk, Per Ola Kristensson &amp; Antti Oulasvirta · Oxford University Press</span></a></li>
+          <li><a href="https://dl.acm.org/doi/abs/10.1145/2907069" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">03</span><span class="reading-kind">Paper</span></span><cite>Research Contributions in Human-Computer Interaction</cite><span class="citation-meta">Jacob O. Wobbrock &amp; Julie A. Kientz · ACM Interactions · 2016</span></a></li>
+          <li><a href="https://link.springer.com/book/10.1007/978-3-319-26633-6" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">04</span><span class="reading-kind">Book</span></span><cite>Modern Statistical Methods for HCI</cite><span class="citation-meta">Judy Robertson &amp; Maurits Kaptein (eds.) · Springer · 2016</span></a></li>
+          <li><a href="https://www.sciencedirect.com/book/monograph/9780128053904/research-methods-in-human-computer-interaction" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">05</span><span class="reading-kind">Book</span></span><cite>Research Methods in Human-Computer Interaction</cite><span class="citation-meta">Jonathan Lazar, Jinjuan Heidi Feng &amp; Harry Hochheiser · Morgan Kaufmann · 2nd ed., 2017</span></a></li>
+          <li><a href="https://dl.acm.org/doi/book/10.1145/3617448" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">06</span><span class="reading-kind">Book</span></span><cite>Pick, Click, Flick!: The Story of Interaction Techniques</cite><span class="citation-meta">Brad A. Myers · ACM Books · 2024</span></a></li>
+          <li><a href="https://global.oup.com/academic/product/computational-interaction-9780198799603" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">07</span><span class="reading-kind">Book</span></span><cite>Computational Interaction</cite><span class="citation-meta">Antti Oulasvirta, Per Ola Kristensson, Xiaojun Bi &amp; Andrew Howes (eds.) · Oxford University Press · 2018</span></a></li>
+          <li><a href="https://www.cambridge.org/core/books/bayesian-methods-for-interaction-and-design/721123C200F67FD94DA8DDFD561162A8" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">08</span><span class="reading-kind">Book</span></span><cite>Bayesian Methods for Interaction and Design</cite><span class="citation-meta">John H. Williamson, Antti Oulasvirta, Per Ola Kristensson &amp; Nikola Banovic (eds.) · Cambridge University Press · 2022</span></a></li>
+          <li><a href="https://www.nngroup.com/books/design-everyday-things-revised/" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">09</span><span class="reading-kind">Classic</span></span><cite>The Design of Everyday Things</cite><span class="citation-meta">Don Norman · Revised and expanded edition · Basic Books</span></a></li>
+          <li><a href="https://ixdf.org/literature" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">10</span><span class="open-access-label">Open access</span></span><cite>The Encyclopedia of Human–Computer Interaction</cite><span class="citation-meta">Interaction Design Foundation · Online reference collection</span></a></li>
+          <li><a href="https://www.emerald.com/fthci" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">11</span><span class="reading-kind">Series</span></span><cite>Foundations and Trends® in Human–Computer Interaction</cite><span class="citation-meta">Emerald Publishing · Research monograph series</span></a></li>
+          <li><a href="https://www.google.co.uk/books/edition/3D_User_Interfaces/fxWSDgAAQBAJ" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">12</span><span class="reading-kind">XR Core</span></span><cite>3D User Interfaces: Theory and Practice</cite><span class="citation-meta">Joseph J. LaViola Jr., Ernst Kruijff, Ryan P. McMahan, Doug A. Bowman &amp; Ivan P. Poupyrev · 2nd ed., Addison-Wesley · 2017</span></a></li>
+          <li><a href="https://taejunkim.com/posts" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">13</span><span class="open-access-label">Open access</span></span><cite>Taejun Kim’s HCI Posts</cite><span class="citation-meta">Taejun Kim · Online essays and research notes</span></a></li>
+          <li><a href="https://www.shengdongzhao.com/book/" target="_blank" rel="noreferrer"><span class="reading-card__top"><span class="reading-num">14</span><span class="open-access-label">Open access</span></span><cite>Navigate the World of HCI Research: A Fresh Researcher’s Roadmap to Architectural and Intellectual Excellence</cite><span class="citation-meta">Shengdong Zhao · Online book</span></a></li>
         </ol>
-        <p>More to be added. Feel free to email me with book/website recommendations that influenced you a lot!</p>
+        <p class="reading-footnote">More to be added. Feel free to email <a href="mailto:xianghci@hku.hk">xianghci@hku.hk</a> with book or website recommendations that influenced you!</p>
       </div>
     </section>
 
     <section class="section section--white final-thought-section">
-      <aside class="supervision-note final-thought-note reveal">
-        <strong class="join-label">A final thought.</strong>
+      <aside class="final-thought-card reveal" data-spatial-card>
+        <span class="eyebrow join-label">A final thought · Dagstuhl Seminar 2024</span>
         <h3>Like the project. Explain its value. (Try to) Seek real impact.</h3>
-        <p>After dinner at a Dagstuhl Seminar in 2024, Professor Inami from the University of Tokyo asked me how I evaluate my own research. I told him: first, I need to actually like the project myself and feel proud of it (otherwise, what’s the point?); second, I should be able to convince others it’s worth something—especially my supervisor, since this is still a PhD journey; and third—this one’s more of a bonus—the real impact. HCI is all about people, so if a technical contribution is strong enough, it might just make its way into industry or even a product.</p>
-        <p>He (Prof. Inami) seemed to like that answer. :)</p>
+        <div class="final-thought__pillars">
+          <div><span>01</span><strong>Like the project</strong><p>Feel genuinely proud of the work you build.</p></div>
+          <div><span>02</span><strong>Explain its value</strong><p>Articulate clearly why it matters to peers and supervisors.</p></div>
+          <div><span>03</span><strong>Seek real impact</strong><p>Let strong technical ideas reach people, industry, or products.</p></div>
+        </div>
+        <p class="final-thought__story">After dinner at a Dagstuhl Seminar in 2024, Professor Inami from the University of Tokyo asked me how I evaluate my own research. I told him: first, I need to actually like the project myself and feel proud of it (otherwise, what’s the point?); second, I should be able to convince others it’s worth something—especially my supervisor, since this is still a PhD journey; and third—this one’s more of a bonus—the real impact. HCI is all about people, so if a technical contribution is strong enough, it might just make its way into industry or even a product. He (Prof. Inami) seemed to like that answer. :)</p>
       </aside>
     </section>
   </main>
@@ -355,6 +583,6 @@
       <span>Department of Data and Systems Engineering, The University of Hong Kong</span>
     </div>
   </footer>
-  <script src="site.js?v=20261219-mobile-theme"></script>
+  <script src="site.js?v=20261219-join-redesign"></script>
 </body>
 </html>

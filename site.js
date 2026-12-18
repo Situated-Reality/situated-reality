@@ -17,6 +17,12 @@
     if (!id) return;
     const target = document.getElementById(id);
     if (target?.matches('.faq details')) {
+      if (target.hidden) {
+        document.querySelectorAll('.faq details').forEach((d) => (d.hidden = false));
+        document.querySelectorAll('[data-faq-filter]').forEach((b) => {
+          b.setAttribute('aria-pressed', String(b.dataset.faqFilter === 'all'));
+        });
+      }
       target.open = true;
       target.scrollIntoView({ block: 'start' });
     }
@@ -344,10 +350,20 @@
 
   const faqExpand = document.querySelector('[data-faq-expand]');
   const faqCollapse = document.querySelector('[data-faq-collapse]');
-  if (faqExpand || faqCollapse) {
+  const faqFilters = [...document.querySelectorAll('[data-faq-filter]')];
+  if (faqExpand || faqCollapse || faqFilters.length) {
     const faqItems = [...document.querySelectorAll('.faq details')];
-    faqExpand?.addEventListener('click', () => faqItems.forEach((d) => (d.open = true)));
+    faqExpand?.addEventListener('click', () => faqItems.forEach((d) => { if (!d.hidden) d.open = true; }));
     faqCollapse?.addEventListener('click', () => faqItems.forEach((d) => (d.open = false)));
+    faqFilters.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const cat = btn.dataset.faqFilter;
+        faqItems.forEach((d) => {
+          d.hidden = cat !== 'all' && d.dataset.faqCat !== cat;
+        });
+        faqFilters.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      });
+    });
   }
 
   /* 11. Research Cinematic Scroll & Interactive HUD Chapter Sync */

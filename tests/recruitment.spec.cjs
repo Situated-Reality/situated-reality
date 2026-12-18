@@ -100,7 +100,7 @@ async function main() {
           assert.equal(await page.locator('#clearing-rounds a[href="mailto:xianghci@hku.hk"]').count(), 1);
           const criteria = await page.locator('#phd-criteria').textContent();
           assert.match(criteria, /future recruitment cycles/);
-          for (const phrase of ['First Class Honours', 'Project 985', 'global top 100', 'global top 50 in the relevant subject', 'already-published, first-author paper in IEEE TVCG', 'preferred qualification, not a mandatory publication requirement']) assert.ok(criteria.includes(phrase), phrase);
+          for (const phrase of ['Project 985', 'Double First-Class', 'Project 211', 'global top 100 overall', 'global top 100 in a relevant subject', '3.6/4.0', 'solid first-author publication']) assert.ok(criteria.includes(phrase), phrase);
           assert.doesNotMatch(text, /Upper Second Class|3\.3\/4\.0|every two weeks|more than 1 month/);
           const ra = await page.locator('#ra-visiting').textContent();
           assert.match(ra, /Unpaid roles \(no salary or stipend\)/);
