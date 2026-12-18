@@ -9,8 +9,9 @@
   <meta name="description" content="2027 PhD main round is closed; exceptional HKU-PS applicants may contact us for clearing rounds. Postdoctoral, RA and visiting opportunities at SiR, HKU.">
   <link rel="canonical" href="https://www.situated-reality.org/join-us">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon-mark.png">
-  <script>(()=>{try{const s=localStorage.getItem('sir-theme');const t=(s==='dark'||s==='light')?s:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-  <link rel="stylesheet" href="site.css?v=20261217-sir-avatars">
+  <meta name="color-scheme" content="light dark">
+  <script>(()=>{let s=null;try{s=localStorage.getItem('sir-theme')}catch(e){}const t=(s==='dark'||s==='light')?s:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='dark'?'#050f19':'#f4f7f6';})();</script>
+  <link rel="stylesheet" href="site.css?v=20261219-mobile-theme">
 </head>
 <body class="join-page">
   <a class="skip" href="#content">Skip to content</a>
@@ -354,6 +355,6 @@
       <span>Department of Data and Systems Engineering, The University of Hong Kong</span>
     </div>
   </footer>
-  <script src="site.js?v=20261217-sir-avatars"></script>
+  <script src="site.js?v=20261219-mobile-theme"></script>
 </body>
 </html>
