@@ -76,7 +76,7 @@ async function main() {
         if (path === 'join-us/') {
           assert.match(text, /The main round for 2027 PhD entry is now closed/);
           assert.match(text, /not received a shortlisting email, please consider your main-round application unsuccessful/);
-          for (const phrase of ['HKU-PS', 'global top-50 university or a leading undergraduate university in China', 'GPA in the top 5% of your cohort', 'published first-author paper at a top-tier conference or journal', 'solid research experience']) assert.ok(text.includes(phrase), phrase);
+          for (const phrase of ['HKU-PS', 'global top-100 university', 'leading undergraduate university (C9) in China', 'National Scholarship', 'GPA in the top 5% of your cohort', 'published first-author paper at a top-tier conference or journal', 'solid research experience']) assert.ok(text.includes(phrase), phrase);
           assert.match(text, /1 September–1 November each year/);
           assert.match(text, /at least eight months before your intended start date/);
           assert.match(text, /funded by their home university/);
@@ -92,7 +92,7 @@ async function main() {
           assert.ok(gradients.every(gradient => gradient.includes('linear-gradient')), 'Ranking numbers retain gradients');
           assert.equal(new Set(gradients).size, 8, 'Ranking colors progress across all eight cards');
           const clearing = await page.locator('#clearing-rounds').textContent();
-          assert.match(clearing, /Applicants must meet all/);
+          assert.match(clearing, /applicants must meet all/i);
           assert.match(clearing, /GPA in the top 5% of your cohort \(or within the top 10% if you have an extensive publication record\)/);
           assert.match(await page.locator('#recruitment-status').textContent(), /Exceptional HKU-PS applicants may contact us for clearing rounds/);
           assert.match(await page.locator('#faq details').filter({ has: page.locator('summary', { hasText: /^2\./ }) }).textContent(), /top-5% undergraduate GPA \(or top 10% with an extensive publication record\)/);
