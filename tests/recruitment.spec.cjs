@@ -94,7 +94,7 @@ async function main() {
           const clearing = await page.locator('#clearing-rounds').textContent();
           assert.match(clearing, /Applicants must meet all/);
           assert.match(clearing, /GPA in the top 5% of your cohort \(or within the top 10% if you have an extensive publication record\)/);
-          assert.match(await page.locator('#recruitment-status').textContent(), /within the top 10% if you have an extensive publication record/);
+          assert.match(await page.locator('#recruitment-status').textContent(), /Exceptional HKU-PS applicants may contact us for clearing rounds/);
           assert.match(await page.locator('#faq details').filter({ has: page.locator('summary', { hasText: /^2\./ }) }).textContent(), /top-5% undergraduate GPA \(or top 10% with an extensive publication record\)/);
           assert.match(clearing, /email me directly/);
           assert.equal(await page.locator('#clearing-rounds a[href="mailto:xianghci@hku.hk"]').count(), 1);
