@@ -37,6 +37,8 @@
   --orange: #e66832;
   --navy: #143055;
   --green: #48a14d;
+  --hl-teal: #00756e;
+  --hl-amber: #b85c00;
 
   /* Spatial glow & shadows */
   --spotlight: rgba(0, 168, 156, 0.11);
@@ -92,6 +94,8 @@ html[data-theme="dark"] {
   --orange: #ff8552;
   --navy: #1d4375;
   --green: #61c466;
+  --hl-teal: #52e5da;
+  --hl-amber: #ffbe4f;
 
   /* Spatial glow & shadows */
   --spotlight: rgba(43, 212, 200, 0.14);
@@ -2464,6 +2468,24 @@ html[data-theme="dark"] .badge {
    Join Us Page — Sticky Sub-Nav, Rankings & Interactive FAQ
    ========================================================================== */
 
+.hl-teal {
+  color: var(--hl-teal);
+  font-weight: 600;
+}
+
+.hl-amber {
+  color: var(--hl-amber);
+  font-weight: 600;
+}
+
+.section--dark .hl-teal {
+  color: #52e5da;
+}
+
+.section--dark .hl-amber {
+  color: #ffbe4f;
+}
+
 .join-page [id] {
   scroll-margin-top: calc(var(--head-h) + 66px);
 }
@@ -2736,7 +2758,7 @@ html[data-theme="dark"] .badge {
 }
 
 .status-pill--open {
-  color: var(--teal-deep);
+  color: var(--hl-teal);
   background: var(--surface-callout-tint);
   border: 1px solid var(--spotlight-border);
 }
