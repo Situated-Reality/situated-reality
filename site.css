@@ -2099,6 +2099,83 @@ aside[id] {
   line-height: 1.48;
 }
 
+.visiting-block {
+  margin-top: 44px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+.visiting-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.visiting-card {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--teal);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.visiting-card .role {
+  display: inline-block;
+  align-self: flex-start;
+  margin: 0 0 12px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-callout-tint);
+  color: var(--teal);
+  font: 700 10px/1.2 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.visiting-card h3 {
+  margin: 0 0 6px;
+  font-size: 1.24rem;
+}
+
+.visiting-card h3 a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.visiting-card h3 a::after {
+  content: " ↗";
+  font-size: 0.85em;
+  color: var(--teal);
+}
+
+.visiting-card h3 a:hover {
+  color: var(--teal);
+  border-bottom-color: var(--teal);
+}
+
+.visiting-card__affil {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.visiting-card__note {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  color: var(--hl-amber);
+  font-size: 0.84rem;
+  font-weight: 560;
+  line-height: 1.5;
+}
+
 .alumni {
   columns: 2;
   column-gap: 48px;
@@ -2107,15 +2184,42 @@ aside[id] {
 }
 
 .alumni li {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
   break-inside: avoid;
   padding: 14px 0;
   border-bottom: 1px solid var(--line);
   color: var(--muted);
 }
 
+.alumni__year {
+  color: var(--teal);
+  font: 700 10.5px/1.2 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.alumni__name {
+  color: var(--ink);
+  font-size: 1.02rem;
+  font-weight: 660;
+}
+
+.alumni__detail {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.alumni__next {
+  color: var(--hl-teal);
+  font-weight: 600;
+}
+
 .alumni a {
   color: var(--ink);
-  font-weight: 650;
+  font-weight: 660;
   text-decoration-color: var(--teal);
   text-underline-offset: 3px;
 }
@@ -4430,6 +4534,7 @@ html[data-theme="dark"] .logo-strip a:hover {
   }
 
   .team-grid,
+  .visiting-grid,
   .kpi-row,
   .kpi-row.kpi-row--four,
   .capability-grid,

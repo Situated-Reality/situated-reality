@@ -298,7 +298,7 @@
       if (teamStatus) {
         teamStatus.textContent =
           role === 'all'
-            ? `Showing all ${visibleCount} lab members and collaborators.`
+            ? `Showing all ${visibleCount} lab and honorary members.`
             : `Showing ${visibleCount} ${visibleCount === 1 ? 'member' : 'members'} in this group.`;
       }
     };
