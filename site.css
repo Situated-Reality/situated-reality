@@ -1033,9 +1033,39 @@ html[data-theme="dark"] .sir-i {
   border-top: 4px solid var(--orange);
 }
 
+.news-recruitment--banner {
+  margin-top: 28px;
+  border-top: 1px solid var(--line);
+  border-left: 4px solid var(--orange);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px 28px;
+  align-items: center;
+}
+
+.news-recruitment--banner .recruitment-notice {
+  margin-top: 12px;
+}
+
+.news-recruitment__extra {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.news-recruitment__aside .button {
+  margin-top: 0;
+  white-space: nowrap;
+}
+
 .news-recruitment .button {
   margin-top: 20px;
   white-space: normal;
+}
+
+.news-recruitment--banner .button {
+  margin-top: 0;
 }
 
 /* Archived News Drawer */
@@ -2714,6 +2744,32 @@ html[data-theme="dark"] .badge {
   padding: 11px 18px;
   font-size: 0.9rem;
   white-space: nowrap;
+}
+
+.srp-promo--aside {
+  margin-top: 0;
+  border-left: 1px solid var(--spotlight-border);
+  border-top: 4px solid var(--teal);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  padding: clamp(22px, 3vw, 34px);
+}
+
+.srp-promo--aside .srp-promo__tags {
+  margin-bottom: 0;
+}
+
+.srp-promo--aside .srp-promo__actions {
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 4px;
+  min-width: 0;
+}
+
+.srp-promo--aside .srp-promo__actions .button {
+  flex: 1 1 auto;
 }
 
 .srp-panel {
@@ -4584,6 +4640,7 @@ html[data-theme="dark"] .logo-strip a:hover {
   .section-grid,
   .about-intro--overview,
   .srp-promo,
+  .news-recruitment--banner,
   .news-highlight,
   .lab-news__grid,
   .news-archive__item,
